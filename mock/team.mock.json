@@ -1,0 +1,227 @@
+{
+  "metadata": {
+    "title": "Team | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "innerHeadline": {
+      "background": {
+        "src": "/img/backgrounds/1920x1280_bg01.webp",
+        "alt": "Azurio Template Sample Image",
+        "width": 1920,
+        "height": 1280
+      },
+      "breadcrumbs": [
+        { "label": "Home", "href": "/" },
+        { "label": "Team", "current": true }
+      ],
+      "anchorLink": {
+        "label": "Our Team",
+        "targetId": "about-team"
+      },
+      "title": {
+        "lead": "Talented minds",
+        "span": "shaping our vision"
+      },
+      "scrollLink": {
+        "label": "Scroll to explore",
+        "targetId": "about-team"
+      }
+    },
+    "splitAboutTeam": {
+      "manifest": {
+        "cursorText": "About us",
+        "href": "/about-us",
+        "lead": "Our team is a blend of creative thinkers, problem-solvers and tech enthusiasts dedicated to bringing your ideas to life.",
+        "span": "Together, we craft innovative solutions that inspire and deliver results."
+      },
+      "images": [
+        {
+          "src": "/img/illustrations/team01.webp",
+          "alt": "Azurio Template Sample Image",
+          "width": 1000,
+          "height": 1500
+        },
+        {
+          "src": "/img/illustrations/team02.webp",
+          "alt": "Azurio Template Sample Image",
+          "width": 1500,
+          "height": 1000
+        }
+      ],
+      "description": {
+        "lead": "We thrive on collaboration, creativity, and innovation, working as a close-knit team where ideas are shared openly and challenges are solved together.",
+        "span": "With strong expertise in web development, we focus on building fast, scalable, and reliable digital products. We value clean architecture and performance, continuously refining our skills and tools to stay ahead of evolving standards."
+      },
+      "tags": [
+        "Innovations",
+        "Excellence",
+        "Creativity",
+        "Experience",
+        "Competence",
+        "Passion"
+      ]
+    },
+    "teamList": {
+      "title": {
+        "lead": "Dreamers and",
+        "trailing": "doers"
+      },
+      "caption": {
+        "lead": "Creatives and strategists united by a passion",
+        "span": "for crafting impactful digital solutions."
+      },
+      "members": [
+        {
+          "name": "Alex Berry",
+          "position": "Co-founder & head of development",
+          "photo": {
+            "src": "/img/avatars/300x300_ava-04.webp",
+            "alt": "Azurio Template Sample Image",
+            "width": 300,
+            "height": 300
+          },
+          "socials": [
+            { "label": "Linkedin", "href": "https://www.linkedin.com/" },
+            { "label": "Facebook", "href": "https://www.facebook.com/" }
+          ]
+        },
+        {
+          "name": "Helen Lemon",
+          "position": "Co-founder & head of design",
+          "photo": {
+            "src": "/img/avatars/300x300_ava-06.webp",
+            "alt": "Azurio Template Sample Image",
+            "width": 300,
+            "height": 300
+          },
+          "socials": [
+            { "label": "Instagram", "href": "https://www.instagram.com/" }
+          ]
+        },
+        {
+          "name": "Sarah Olive",
+          "position": "Creative Designer",
+          "photo": {
+            "src": "/img/avatars/300x300_ava-02.webp",
+            "alt": "Azurio Template Sample Image",
+            "width": 300,
+            "height": 300
+          },
+          "socials": [
+            { "label": "Linkedin", "href": "https://www.linkedin.com/" }
+          ]
+        },
+        {
+          "name": "Johanna Cherry",
+          "position": "Brand Identity Expert",
+          "photo": {
+            "src": "/img/avatars/300x300_ava-03.webp",
+            "alt": "Azurio Template Sample Image",
+            "width": 300,
+            "height": 300
+          },
+          "socials": [
+            { "label": "Linkedin", "href": "https://www.linkedin.com/" }
+          ]
+        },
+        {
+          "name": "John Lemon",
+          "position": "Digital Marketing Strategist",
+          "photo": {
+            "src": "/img/avatars/300x300_ava-01.webp",
+            "alt": "Azurio Template Sample Image",
+            "width": 300,
+            "height": 300
+          },
+          "socials": [
+            { "label": "Linkedin", "href": "https://www.linkedin.com/" }
+          ]
+        }
+      ]
+    },
+    "parallaxDividerImage": {
+      "button": {
+        "label": "Contact Us",
+        "href": "/contact"
+      },
+      "caption": {
+        "cursorText": "Let's Meet",
+        "href": "/contact",
+        "title": "Small but powerful team"
+      }
+    },
+    "testimonialsSlider": {
+      "title": "Clients say",
+      "logoLink": {
+        "href": "https://clutch.co/",
+        "ariaLabel": "Clutch Link"
+      },
+      "slides": [
+        {
+          "id": "team-ashley-cherry",
+          "descriptionLead": "Azurio team took the time to understand our business needs",
+          "descriptionSpan": "and translated them into a beautifully designed, user-friendly website.",
+          "photoSrc": "/img/avatars/300x300_ava-02.webp",
+          "photoAlt": "Azurio Template Example Image",
+          "name": "Ashley Cherry",
+          "rolePrefix": "SEO in",
+          "companyName": "Eye Candy"
+        },
+        {
+          "id": "team-lea-tomato",
+          "descriptionLead": "Azurio team nailed it!",
+          "descriptionSpan": "They understood our vision and delivered a sleek, intuitive site that our clients love.",
+          "photoSrc": "/img/avatars/300x300_ava-05.webp",
+          "photoAlt": "Azurio Template Example Image",
+          "name": "Lea Tomato",
+          "rolePrefix": "Senior designer in",
+          "companyName": "The Way"
+        },
+        {
+          "id": "team-patrick-pineapple",
+          "descriptionLead": "The team's attention to detail, creativity, and technical expertise exceeded our expectations.",
+          "descriptionSpan": "We've received so much positive feedback from our customers already.",
+          "photoSrc": "/img/avatars/300x300_ava-04.webp",
+          "photoAlt": "Azurio Template Example Image",
+          "name": "Patrick Pineapple",
+          "rolePrefix": "SEO in",
+          "companyName": "Instant Design"
+        },
+        {
+          "id": "team-john-lemon",
+          "descriptionLead": "Working with Azurio team was an absolute pleasure!",
+          "descriptionSpan": "They took the time to understand our business needs and translated them into a beautifully designed, user-friendly website.",
+          "photoSrc": "/img/avatars/300x300_ava-01.webp",
+          "photoAlt": "Azurio Template Example Image",
+          "name": "John Lemon",
+          "rolePrefix": "Brand Manager in",
+          "companyName": "Instant Design"
+        }
+      ]
+    },
+    "ctaWithMarquee": {
+      "button": {
+        "label": "Write a line",
+        "href": "/contact"
+      },
+      "caption": {
+        "cursorText": "Contact Us",
+        "href": "/contact",
+        "title": "Let's talk about your project"
+      },
+      "marqueeItems": [
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "alt": "", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "alt": "", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "alt": "", "width": 800, "height": 1200 } },
+        { "tag": "Digital Art", "image": { "src": "/img/cta/mar_06.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "Packaging", "image": { "src": "/img/cta/mar_07.webp", "alt": "", "width": 1200, "height": 900 } },
+        { "tag": "Motion", "image": { "src": "/img/cta/mar_08.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_09.webp", "alt": "", "width": 800, "height": 1200 } },
+        { "tag": "Video Production", "image": { "src": "/img/cta/mar_10.webp", "alt": "", "width": 1200, "height": 873 } }
+      ]
+    }
+  }
+}

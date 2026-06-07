@@ -1,0 +1,339 @@
+{
+  "metadata": {
+    "title": "Index Digital Agency | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "hero": {
+      "headline": "Design, tech & some magic",
+      "outroText": "Ready for the game changing project?",
+      "scrollCta": {
+        "caption": "Scroll to explore",
+        "targetId": "about"
+      },
+      "video": {
+        "poster": "video/1280x720_hero-02.webp",
+        "sources": [
+          { "src": "video/1280x720_hero-02.mp4", "type": "video/mp4" },
+          { "src": "video/1280x720_hero-02.webm", "type": "video/webm" }
+        ]
+      },
+      "coverImage": {
+        "src": "/img/hero/hero-03_cover.webp",
+        "alt": "Azurio Template Sample Image",
+        "width": 1920,
+        "height": 1200
+      },
+      "scrollImages": [
+        { "src": "/img/hero/hero-03_1.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800, "href": "/project-details" },
+        { "src": "/img/hero/hero-03_2.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_3.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_4.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_5.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_6.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_7.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_8.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_9.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_10.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_11.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_12.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_13.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_14.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_15.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_16.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_17.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_18.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_19.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 },
+        { "src": "/img/hero/hero-03_20.webp", "alt": "Azurio Template Sample Image", "width": 1280, "height": 800 }
+      ],
+      "socials": [
+        { "name": "Dribbble", "url": "https://dribbble.com/" },
+        { "name": "Behance", "url": "https://www.behance.net/" },
+        { "name": "Github", "url": "https://github.com/" },
+        { "name": "Codepen", "url": "https://codepen.io/" },
+        { "name": "Figma Community", "url": "https://www.figma.com/community" }
+      ]
+    },
+    "aboutProcess": {
+      "manifest": {
+        "text": "We are a creative web agency specializing in innovative design and cutting-edge development.",
+        "highlight": "We help businesses stand out and thrive in the modern landscape.",
+        "href": "/about-me",
+        "cursorText": "About us"
+      },
+      "processSteps": [
+        {
+          "icon": "ph ph-crosshair",
+          "title": "Strategy",
+          "description": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design.",
+          "timeline": "1-2 weeks timeline"
+        },
+        {
+          "icon": "ph ph-bezier-curve",
+          "title": "Design",
+          "description": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design.",
+          "timeline": "~2 weeks timeline"
+        },
+        {
+          "icon": "ph ph-codesandbox-logo",
+          "title": "Development",
+          "description": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design.",
+          "timeline": "3-4 weeks timeline"
+        }
+      ]
+    },
+    "projectsShowcase": {
+      "projects": [
+        {
+          "titleLines": ["Editorial", "illustrations set"],
+          "bgImageSrc": "/img/works/1920x1280_pr01.webp",
+          "cardImageSrc": "/img/works/700x700_pr01.webp",
+          "cardImageAlt": "Editorial illustrations project preview",
+          "cursorText": "View Work",
+          "href": "/project-details",
+          "tags": ["Design", "Illustrations", "Packaging", "Marketing"]
+        },
+        {
+          "titleLines": ["Interactive", "concept"],
+          "bgImageSrc": "/img/works/1920x1280_pr02.webp",
+          "cardImageSrc": "/img/works/700x700_pr02.webp",
+          "cardImageAlt": "Interactive concept project preview",
+          "cursorText": "Behance",
+          "href": "/project-details",
+          "tags": ["UI/UX", "Development", "Brand", "Web App"]
+        },
+        {
+          "titleLines": ["Creative", "studio template"],
+          "bgImageSrc": "/img/works/1920x1280_pr03.webp",
+          "cardImageSrc": "/img/works/700x700_pr03.webp",
+          "cardImageAlt": "Creative studio template project preview",
+          "cursorText": "View Work",
+          "href": "/project-details",
+          "tags": ["Design", "Illustrations", "Packaging", "Marketing"]
+        }
+      ]
+    },
+    "servicesList": {
+      "sectionTitle": {
+        "headline": "Intersection of art & technology",
+        "ctaText": "All Services",
+        "ctaHref": "/services"
+      },
+      "services": [
+        {
+          "number": "[01]",
+          "title": "Graphic design",
+          "description": "We create visually compelling designs that enhance user experience. We make sure your brand's visuals resonate with your audience.",
+          "href": "/services",
+          "cursorImage": "/img/services/500x500_s01.webp"
+        },
+        {
+          "number": "[02]",
+          "title": "Creative development",
+          "description": "We build high-performance websites and applications using modern technologies. Our solutions are designed to be scalable and functional for optimal performance.",
+          "href": "/services",
+          "cursorImage": "/img/services/500x500_s02.webp"
+        },
+        {
+          "number": "[03]",
+          "title": "Digital marketing solutions",
+          "description": "SEO and content marketing, social media management and paid campaigns - we help you reach and engage your target audience effectively.",
+          "href": "/services",
+          "cursorImage": "/img/services/500x500_s03.webp"
+        },
+        {
+          "number": "[04]",
+          "title": "Brand identity",
+          "description": "From logo design to comprehensive brand strategies, we ensure your business stands out with a unique visual identity and consistent messaging across all touchpoints.",
+          "href": "/services",
+          "cursorImage": "/img/services/500x500_s04.webp"
+        },
+        {
+          "number": "[05]",
+          "title": "Long-lasting support",
+          "description": "We take the time to understand your unique needs and create tailored design solutions to help you make an impact.",
+          "href": "/services",
+          "cursorImage": "/img/services/500x500_s05.webp"
+        }
+      ]
+    },
+    "parallaxDividerVideo": {
+      "video": {
+        "poster": "video/1280x720_bus.webp",
+        "sources": [
+          { "type": "video/mp4", "src": "video/1280x720_bus.mp4" },
+          { "type": "video/webm", "src": "video/1280x720_bus.webm" }
+        ]
+      }
+    },
+    "testimonialsSticky": {
+      "sectionTitle": {
+        "headlineLines": ["Few words", "from our clients"],
+        "logoLink": {
+          "ariaLabel": "Clutch Link",
+          "url": "https://clutch.co/",
+          "alt": "Clutch"
+        }
+      },
+      "testimonials": [
+        {
+          "quote": "Working with Azurio team was",
+          "quoteHighlight": "an absolute pleasure!",
+          "author": "John Lemon",
+          "position": "Brand manager in",
+          "company": "Instant design",
+          "ctaText": "Project Page",
+          "ctaHref": "#0",
+          "photo": {
+            "src": "/img/avatars/300x300_ava-01.webp",
+            "alt": "Azurio Template Example Image",
+            "width": 300,
+            "height": 300
+          },
+          "largeImage": {
+            "src": "/img/avatars/800x800_ava-01.webp",
+            "alt": "Azurio Template Example Image",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "quote": "Azurio team took the time to understand our business needs",
+          "quoteHighlight": "and translated them into a beautifully designed, user-friendly website.",
+          "author": "Ashley Cherry",
+          "position": "SEO in",
+          "company": "Eye Candy",
+          "ctaText": "Project Page",
+          "ctaHref": "#0",
+          "photo": {
+            "src": "/img/avatars/300x300_ava-02.webp",
+            "alt": "Azurio Template Example Image",
+            "width": 300,
+            "height": 300
+          },
+          "largeImage": {
+            "src": "/img/avatars/800x800_ava-02.webp",
+            "alt": "Azurio Template Example Image",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "quote": "The Azurio team nailed it! They understood our vision",
+          "quoteHighlight": "and delivered a sleek, intuitive site that our clients love.",
+          "author": "Lea Tomato",
+          "position": "Senior designer in",
+          "company": "The Way",
+          "ctaText": "Project Page",
+          "ctaHref": "#0",
+          "photo": {
+            "src": "/img/avatars/300x300_ava-03.webp",
+            "alt": "Azurio Template Example Image",
+            "width": 300,
+            "height": 300
+          },
+          "largeImage": {
+            "src": "/img/avatars/800x800_ava-03.webp",
+            "alt": "Azurio Template Example Image",
+            "width": 800,
+            "height": 800
+          }
+        },
+        {
+          "quote": "The team attention to detail, creativity, and technical expertise exceeded our expectations.",
+          "quoteHighlight": "We have received so much positive feedback from our customers already.",
+          "author": "Patrick Pineapple",
+          "position": "SEO in",
+          "company": "Instant design",
+          "ctaText": "Project Page",
+          "ctaHref": "#0",
+          "photo": {
+            "src": "/img/avatars/300x300_ava-04.webp",
+            "alt": "Azurio Template Example Image",
+            "width": 300,
+            "height": 300
+          }
+        },
+        {
+          "quote": "Amazing experience!",
+          "quoteHighlight": "Our new website truly reflects our brand.",
+          "author": "Mary Cucumber",
+          "position": "Brand manager in",
+          "company": "Hyper",
+          "ctaText": "Project Page",
+          "ctaHref": "#0",
+          "photo": {
+            "src": "/img/avatars/300x300_ava-05.webp",
+            "alt": "Azurio Template Example Image",
+            "width": 300,
+            "height": 300
+          },
+          "largeImage": {
+            "src": "/img/avatars/800x800_ava-04.webp",
+            "alt": "Azurio Template Example Image",
+            "width": 800,
+            "height": 800
+          }
+        }
+      ]
+    },
+    "parallaxDividerImage": {
+      "imageClassName": "mxd-divider__image divider-image-6 parallax-img"
+    },
+    "blogPreview": {
+      "sectionTitle": {
+        "headlineLines": ["Featured", "news"],
+        "ctaText": "News Overview",
+        "ctaHref": "/blog-standard"
+      },
+      "posts": [
+        {
+          "tags": ["Press", "Insights"],
+          "readingTime": "5 mins",
+          "title": "Frontend innovations and user journeys",
+          "author": "John Lemon",
+          "date": "02 February, 2026",
+          "excerpt": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design.",
+          "href": "/blog-article",
+          "cursorText": "Read Post",
+          "cursorImage": "/img/blog/preview/500x500_pr01.webp"
+        },
+        {
+          "tags": ["News", "Insights"],
+          "readingTime": "3 mins",
+          "title": "Elevating digital workshops with engaging design",
+          "author": "Jenny Pineapple",
+          "date": "28 January, 2026",
+          "excerpt": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design.",
+          "href": "/blog-article",
+          "cursorText": "Read Post",
+          "cursorImage": "/img/blog/preview/500x500_pr02.webp"
+        }
+      ]
+    },
+    "divider": {
+      "ctaText": "Contact",
+      "ctaHref": "/contact",
+      "headline": "Ready for the game changing project?",
+      "headlineHref": "/contact",
+      "headlineCursorText": "Let's Talk",
+      "gifImage": {
+        "src": "/img/gifs/nice-thumbs-up.gif",
+        "alt": "Azurio Template Example Image",
+        "width": 640,
+        "height": 440
+      },
+      "cursorTrailImages": [
+        { "src": "/img/cursor-trail-transparent/01_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 400, "height": 521 },
+        { "src": "/img/cursor-trail-transparent/02_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 412, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/03_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 485, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/04_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 530, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/05_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 400, "height": 520 },
+        { "src": "/img/cursor-trail-transparent/06_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 407, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/07_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 400, "height": 480 },
+        { "src": "/img/cursor-trail-transparent/08_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 637, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/09_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 400, "height": 992 }
+      ]
+    }
+  }
+}

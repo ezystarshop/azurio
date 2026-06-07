@@ -1,0 +1,272 @@
+{
+  "metadata": {
+    "title": "About Us | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "innerHeadline": {
+      "studioButton": { "label": "Studio", "targetId": "process" },
+      "headline": {
+        "prefix": "Creating engaging",
+        "link1": { "label": "user experiences", "href": "/works-default" },
+        "connector": "and",
+        "link2": { "label": "design solutions", "href": "/works-default" }
+      },
+      "banners": [
+        { "src": "/img/illustrations/about-us-01.webp", "alt": "Azurio Template Sample Image", "width": 640, "height": 480 },
+        { "src": "/img/illustrations/about-us-02.webp", "alt": "Azurio Template Sample Image", "width": 560, "height": 700 },
+        { "src": "/img/illustrations/about-us-03.webp", "alt": "Azurio Template Sample Image", "width": 640, "height": 480 },
+        { "src": "/img/illustrations/about-us-04.webp", "alt": "Azurio Template Sample Image", "width": 560, "height": 700 },
+        { "src": "/img/illustrations/about-us-05.webp", "alt": "Azurio Template Sample Image", "width": 560, "height": 700 },
+        { "src": "/img/illustrations/about-us-06.webp", "alt": "Azurio Template Sample Image", "width": 640, "height": 480 },
+        { "src": "/img/illustrations/about-us-07.webp", "alt": "Azurio Template Sample Image", "width": 560, "height": 700 },
+        { "src": "/img/illustrations/about-us-08.webp", "alt": "Azurio Template Sample Image", "width": 640, "height": 480 }
+      ],
+      "socials": [
+        { "label": "Dribbble", "href": "https://dribbble.com/" },
+        { "label": "Behance", "href": "https://www.behance.net/" },
+        { "label": "Github", "href": "https://github.com/" },
+        { "label": "Codepen", "href": "https://codepen.io/" },
+        { "label": "Figma Community", "href": "https://www.figma.com/community" }
+      ],
+      "scrollButton": { "label": "Scroll to explore", "targetId": "process" },
+      "breadcrumbs": [
+        { "label": "Home", "href": "/" },
+        { "label": "About Us", "current": true }
+      ]
+    },
+    "parallaxDividerImage": {
+      "variant": "divider-image-12"
+    },
+    "process": {
+      "manifest": {
+        "lead": "We are a creative web agency specializing in innovative design and cutting-edge development.",
+        "span": "We help businesses stand out and thrive in the modern landscape.",
+        "cursorText": "View Works",
+        "href": "/works-default"
+      },
+      "points": [
+        {
+          "icon": "ph ph-crosshair",
+          "title": "Strategy",
+          "description": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design.",
+          "timeline": "1-2 weeks timeline"
+        },
+        {
+          "icon": "ph ph-bezier-curve",
+          "title": "Design",
+          "description": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design.",
+          "timeline": "~2 weeks timeline"
+        },
+        {
+          "icon": "ph ph-codesandbox-logo",
+          "title": "Development",
+          "description": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design.",
+          "timeline": "3-4 weeks timeline"
+        }
+      ]
+    },
+    "doubleMarqueeDivider": {
+      "imagesLeft": [
+        { "src": "/img/cta/mar_01.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 1200 },
+        { "src": "/img/cta/mar_02.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 685 },
+        { "src": "/img/cta/mar_03.webp", "alt": "Azurio Template Image Example", "width": 700, "height": 700 },
+        { "src": "/img/cta/mar_04.webp", "alt": "Azurio Template Image Example", "width": 737, "height": 1200 },
+        { "src": "/img/cta/mar_05.webp", "alt": "Azurio Template Image Example", "width": 800, "height": 1200 },
+        { "src": "/img/cta/mar_06.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 1200 },
+        { "src": "/img/cta/mar_07.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 900 },
+        { "src": "/img/cta/mar_08.webp", "alt": "Azurio Template Image Example", "width": 737, "height": 1200 },
+        { "src": "/img/cta/mar_09.webp", "alt": "Azurio Template Image Example", "width": 800, "height": 1200 },
+        { "src": "/img/cta/mar_10.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 873 },
+        { "src": "/img/cta/mar_11.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 1200 },
+        { "src": "/img/cta/mar_12.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 685 },
+        { "src": "/img/cta/mar_13.webp", "alt": "Azurio Template Image Example", "width": 700, "height": 700 },
+        { "src": "/img/cta/mar_14.webp", "alt": "Azurio Template Image Example", "width": 737, "height": 1200 },
+        { "src": "/img/cta/mar_15.webp", "alt": "Azurio Template Image Example", "width": 800, "height": 1200 }
+      ],
+      "imagesRight": [
+        { "src": "/img/cta/mar_15.webp", "alt": "Azurio Template Image Example", "width": 800, "height": 1200 },
+        { "src": "/img/cta/mar_14.webp", "alt": "Azurio Template Image Example", "width": 737, "height": 1200 },
+        { "src": "/img/cta/mar_13.webp", "alt": "Azurio Template Image Example", "width": 700, "height": 700 },
+        { "src": "/img/cta/mar_12.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 685 },
+        { "src": "/img/cta/mar_11.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 1200 },
+        { "src": "/img/cta/mar_10.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 873 },
+        { "src": "/img/cta/mar_09.webp", "alt": "Azurio Template Image Example", "width": 800, "height": 1200 },
+        { "src": "/img/cta/mar_08.webp", "alt": "Azurio Template Image Example", "width": 737, "height": 1200 },
+        { "src": "/img/cta/mar_07.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 900 },
+        { "src": "/img/cta/mar_06.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 1200 },
+        { "src": "/img/cta/mar_05.webp", "alt": "Azurio Template Image Example", "width": 800, "height": 1200 },
+        { "src": "/img/cta/mar_04.webp", "alt": "Azurio Template Image Example", "width": 737, "height": 1200 },
+        { "src": "/img/cta/mar_03.webp", "alt": "Azurio Template Image Example", "width": 700, "height": 700 },
+        { "src": "/img/cta/mar_02.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 685 },
+        { "src": "/img/cta/mar_01.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 1200 }
+      ]
+    },
+    "awards": {
+      "title": "Awards & publications",
+      "ctaButton": { "label": "Case Studies", "href": "/works-default" },
+      "items": [
+        {
+          "title": "Some article on Medium",
+          "image": { "src": "/img/illustrations/awards01.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+          "tags": ["UI/UX design", "Development"],
+          "date": "2026",
+          "href": "https://medium.com/",
+          "cursorText": "Read Post"
+        },
+        {
+          "title": "Awwwards nomination",
+          "image": { "src": "/img/illustrations/awards02.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+          "tags": ["UI/UX", "Frontend"],
+          "date": "2026",
+          "href": "https://www.awwwards.com/",
+          "cursorText": "See Page"
+        },
+        {
+          "title": "Behance curated work",
+          "image": { "src": "/img/illustrations/awards03.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+          "tags": ["Illustrations", "Graphic design"],
+          "date": "2025",
+          "href": "https://www.behance.net/",
+          "cursorText": "Know More"
+        },
+        {
+          "title": "Article on Medium",
+          "image": { "src": "/img/illustrations/awards04.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+          "tags": ["UI/UX", "Frontend"],
+          "date": "2026",
+          "href": "https://medium.com/",
+          "cursorText": "Read Post"
+        },
+        {
+          "title": "Awwwards nomination",
+          "image": { "src": "/img/illustrations/awards05.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+          "tags": ["UI/UX design", "Development"],
+          "date": "2025",
+          "href": "https://www.awwwards.com/",
+          "cursorText": "See Page"
+        },
+        {
+          "title": "CSS Design Awards",
+          "image": { "src": "/img/illustrations/awards06.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+          "tags": ["Illustrations", "Web Design", "Development"],
+          "date": "2025",
+          "href": "https://www.cssdesignawards.com/",
+          "cursorText": "Know More"
+        }
+      ]
+    },
+    "teamGrid": {
+      "title": "Creative leaders",
+      "ctaButton": { "label": "Our Team", "href": "/team" },
+      "caption": {
+        "lead": "Technical experts dedicated to delivering",
+        "span": "flawless, high-performing digital experiences."
+      },
+      "members": [
+        {
+          "name": "Helen Pineapple",
+          "position": "Co-founder & head of design",
+          "photo": { "src": "/img/avatars/800x800_ava-05.webp", "alt": "Azurio Template Team Member Photo", "width": 800, "height": 800 },
+          "socials": [
+            { "label": "Linkedin", "href": "https://www.linkedin.com/" },
+            { "label": "Behance", "href": "https://www.behance.net/" }
+          ]
+        },
+        {
+          "name": "Alex Tomato",
+          "position": "SEO, Brand manager",
+          "photo": { "src": "/img/avatars/800x800_ava-06.webp", "alt": "Azurio Template Team Member Photo", "width": 800, "height": 800 },
+          "socials": [
+            { "label": "Linkedin", "href": "https://www.linkedin.com/" },
+            { "label": "Behance", "href": "https://www.behance.net/" }
+          ]
+        },
+        {
+          "name": "Jenny Berry",
+          "position": "Frontend Developer",
+          "photo": { "src": "/img/avatars/800x800_ava-07.webp", "alt": "Azurio Template Team Member Photo", "width": 800, "height": 800 },
+          "socials": [
+            { "label": "Linkedin", "href": "https://www.linkedin.com/" },
+            { "label": "Behance", "href": "https://www.behance.net/" }
+          ]
+        }
+      ]
+    },
+    "parallaxDividerImage2": {
+      "variant": "divider-image-13"
+    },
+    "approach": {
+      "approachBlock": {
+        "label": "/ Approach",
+        "manifest": {
+          "lead": "From pixel-perfect designs to flawless code, every aspect of our projects is crafted with care to ensure the highest standards of quality.",
+          "span": "We stay ahead of design trends, offering modern and visually impactful solutions that set your brand apart."
+        }
+      },
+      "statsBlock": {
+        "label": "/ Some stats",
+        "stats": [
+          { "value": "50+", "caption": "Happy clients who trust our work" },
+          { "value": "94%", "caption": "Clients come back for a new projects" },
+          { "value": "7+", "caption": "Years of professional experience" },
+          { "value": "80+", "caption": "Successfully completed projects" }
+        ]
+      }
+    },
+    "blogPreview": {
+      "title": "Featured news",
+      "ctaButton": { "label": "News Overview", "href": "/blog-standard" },
+      "posts": [
+        {
+          "date": "03 January, 2026",
+          "title": "Frontend innovations and user journeys",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-01.webp", "alt": "Blog Preview Image", "width": 1170, "height": 800 },
+          "href": "/blog-article"
+        },
+        {
+          "date": "15 January, 2026",
+          "title": "Branding in creating digital experiences",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-02.webp", "alt": "Blog Preview Image", "width": 1200, "height": 1200 },
+          "href": "/blog-article"
+        },
+        {
+          "date": "28 January, 2026",
+          "title": "Elevating digital workshops with engaging design",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-04.webp", "alt": "Blog Preview Image", "width": 853, "height": 1280 },
+          "href": "/blog-article"
+        },
+        {
+          "date": "02 February, 2026",
+          "title": "Designing for the future of interactive digital spaces",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-03.webp", "alt": "Blog Preview Image", "width": 1423, "height": 800 },
+          "href": "/blog-article"
+        }
+      ]
+    },
+    "ctaWithMarquee": {
+      "buttonCaption": "Write a line",
+      "buttonHref": "/contact",
+      "caption": "Let's talk about your project",
+      "captionHref": "/contact",
+      "captionCursorText": "Contact Us",
+      "marqueeItems": [
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "width": 800, "height": 1200 } },
+        { "tag": "Digital Art", "image": { "src": "/img/cta/mar_06.webp", "width": 1200, "height": 1200 } },
+        { "tag": "Packaging", "image": { "src": "/img/cta/mar_07.webp", "width": 1200, "height": 900 } },
+        { "tag": "Motion", "image": { "src": "/img/cta/mar_08.webp", "width": 737, "height": 1200 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_09.webp", "width": 800, "height": 1200 } },
+        { "tag": "Video Production", "image": { "src": "/img/cta/mar_10.webp", "width": 1200, "height": 873 } },
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "width": 800, "height": 1200 } }
+      ]
+    }
+  }
+}

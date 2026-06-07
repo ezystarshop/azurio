@@ -1,0 +1,106 @@
+{
+  "metadata": {
+    "title": "Contact | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "innerHeadline": {
+      "breadcrumbs": [
+        { "label": "Home", "href": "/" },
+        { "label": "Contact", "current": true }
+      ],
+      "title": "Let's make it happen",
+      "caption": {
+        "lead": "Have questions? We've got the answers! Here, you'll find clear and concise information",
+        "span": "about our services, process, and what to expect when working with us. If you need more details, feel free to reach out!"
+      },
+      "contactForm": {
+        "subjectDefault": "New message from contact page",
+        "fields": [
+          { "name": "name", "type": "text", "placeholder": "Your name*", "autoComplete": "name", "required": true },
+          { "name": "company", "type": "text", "placeholder": "Company name", "autoComplete": "organization", "required": false },
+          { "name": "email", "type": "email", "placeholder": "Email*", "autoComplete": "email", "required": true },
+          { "name": "phone", "type": "tel", "placeholder": "Phone", "autoComplete": "tel", "required": false },
+          { "name": "message", "type": "textarea", "placeholder": "A few words about your project*", "required": true }
+        ],
+        "submitButton": "Submit",
+        "submittingLabel": "Sending…",
+        "successTitle": "Done!",
+        "successMessage": "Thanks for your message. We'll get back as soon as possible.",
+        "errorFallback": "Something went wrong. Please try again in a moment.",
+        "errorRequestFailed": "Request failed. Check your connection, ad-blockers, and try again.",
+        "errorMissingKey": "Set NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY in .env.local (get a key at web3forms.com), then restart the dev server."
+      },
+      "emailLink": {
+        "text": "hello@azurio.com",
+        "href": "mailto:hello@azurio.com?subject=Message%20from%20your%20site",
+        "ariaLabel": "Send email to hello@azurio.com",
+        "cursorText": "Let's chat"
+      }
+    },
+    "socials": {
+      "title": "Connect",
+      "items": [
+        { "number": "[01]", "label": "Dribbble", "href": "https://dribbble.com/" },
+        { "number": "[02]", "label": "Behance", "href": "https://www.behance.net/" },
+        { "number": "[03]", "label": "Github", "href": "https://github.com/" },
+        { "number": "[04]", "label": "Codepen", "href": "https://codepen.io/" },
+        { "number": "[05]", "label": "Figma Community", "href": "https://www.figma.com/community" }
+      ]
+    },
+    "parallaxDividerImage": {
+      "variant": "divider-image-9"
+    },
+    "sectionTitle": {
+      "title": "Welcome to our office",
+      "paragraph": {
+        "lead": "Inspiring ideas, creative insights, and the latest in design and tech.",
+        "span": "Fueling innovation for your digital journey."
+      },
+      "offices": [
+        {
+          "city": "New York",
+          "address": "11 West 53 Street,\nNew York, NY\n10019",
+          "mapHref": "https://goo.gl/maps/nWXKpGaDPuyH6gxRA",
+          "phone": "+1 212-708-9400",
+          "phoneHref": "tel:+12127089400",
+          "email": "hello@azurio.com",
+          "emailHref": "mailto:hello@azurio.com?subject=Message%20from%20your%20site"
+        },
+        {
+          "city": "Oakland",
+          "address": "3400 Broadway,\nOakland, CA\n94611",
+          "mapHref": "https://goo.gl/maps/xap5o3MZBuC6DFHz8",
+          "phone": "+1 510-457-0211",
+          "phoneHref": "tel:+15104570211",
+          "email": "hello@azurio.com",
+          "emailHref": "mailto:hello@azurio.com?subject=Message%20from%20your%20site"
+        }
+      ]
+    },
+    "ctaWithMarquee": {
+      "buttonCaption": "Write a line",
+      "buttonHref": "/contact",
+      "caption": "Let's talk about your project",
+      "captionHref": "/contact",
+      "captionCursorText": "Contact Us",
+      "marqueeItems": [
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "width": 800, "height": 1200 } },
+        { "tag": "Digital Art", "image": { "src": "/img/cta/mar_06.webp", "width": 1200, "height": 1200 } },
+        { "tag": "Packaging", "image": { "src": "/img/cta/mar_07.webp", "width": 1200, "height": 900 } },
+        { "tag": "Motion", "image": { "src": "/img/cta/mar_08.webp", "width": 737, "height": 1200 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_09.webp", "width": 800, "height": 1200 } },
+        { "tag": "Video Production", "image": { "src": "/img/cta/mar_10.webp", "width": 1200, "height": 873 } },
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "width": 800, "height": 1200 } }
+      ]
+    }
+  }
+}

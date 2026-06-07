@@ -1,0 +1,179 @@
+{
+  "metadata": {
+    "title": "Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "hero": {
+      "tagColumns": [
+        ["Innovations", "Excellence", "Experience", "Competence", "Passion"],
+        ["IU/UX", "App design", "Development", "Branding", "Motion"]
+      ],
+      "contacts": [
+        { "label": "+1 212-708-9400", "href": "tel:+12127089400" },
+        { "label": "@azurioagency", "href": "https://www.instagram.com/" },
+        { "label": "hello@azurio.com", "href": "mailto:hello@azurio.com?subject=Message%20from%20your%20site" }
+      ],
+      "video": {
+        "poster": "video/360x225_hero-01.webp",
+        "sources": [
+          { "type": "video/mp4", "src": "video/360x225_hero-01.mp4" },
+          { "type": "video/webm", "src": "video/360x225_hero-01.webm" }
+        ]
+      },
+      "videoCta": {
+        "caption": "New Case",
+        "href": "/project-details"
+      },
+      "fullwidthCaption": {
+        "text": "Azurio",
+        "href": "/contact",
+        "cursorText": "Let's Chat"
+      }
+    },
+    "protectsStack": {
+      "marqueeWords": ["Design/", "Development/", "Branding/", "eCommerce/", "Marketing/"],
+      "cardCtaLabel": "Know More",
+      "cardCtaHref": "/project-details",
+      "cardCursorText": "View Work",
+      "projects": [
+        {
+          "title": "NFT project branding",
+          "imageSrc": "/img/works/showcase-stack/pr03.webp",
+          "imageAlt": "Project Preview Image",
+          "imageWidth": 1920,
+          "imageHeight": 1180,
+          "tags": ["Design", "Illustrations", "Packaging", "marketing"]
+        },
+        {
+          "title": "Interactive app concept",
+          "imageSrc": "/img/works/showcase-stack/pr02.webp",
+          "imageAlt": "Project Preview Image",
+          "imageWidth": 2200,
+          "imageHeight": 1240,
+          "tags": ["Design", "Illustrations", "Packaging", "marketing"]
+        },
+        {
+          "title": "Editorial illustrations set",
+          "imageSrc": "/img/works/showcase-stack/pr01.webp",
+          "imageAlt": "Project Preview Image",
+          "imageWidth": 1920,
+          "imageHeight": 1180,
+          "tags": ["Design", "Illustrations", "Packaging", "marketing"]
+        },
+        {
+          "title": "Creative studio template",
+          "imageSrc": "/img/works/showcase-stack/pr04.webp",
+          "imageAlt": "Project Preview Image",
+          "imageWidth": 1920,
+          "imageHeight": 1180,
+          "coverClassName": "cover-darken",
+          "tags": ["Design", "Illustrations", "Packaging", "marketing"]
+        }
+      ]
+    },
+    "dividerStickyCaption": {
+      "topCtaLabel": "Services",
+      "topCtaHref": "/services",
+      "captionCursorText": "What We Do",
+      "captionHref": "/services",
+      "captionText": "Digital agency specializing in innovative design & cutting-edge development",
+      "highlightedWords": ["innovative design", "development"]
+    },
+    "dividerStickyImages": {
+      "ctaLabel": "Process",
+      "ctaHref": "/services"
+    },
+    "splitDescription": {
+      "manifest": {
+        "ctaLabel": "The Studio",
+        "ctaHref": "/about-us",
+        "cursorText": "About Us",
+        "headline": "We are a creative web agency specializing in innovative design and cutting-edge development.",
+        "subHeadline": "We help businesses stand out and thrive in the modern landscape."
+      },
+      "image": {
+        "src": "/img/illustrations/about04.webp",
+        "alt": "Azurio Template Example Image",
+        "width": 1200,
+        "height": 800
+      },
+      "description": {
+        "primary": "From pixel-perfect designs to flawless code, every aspect of our projects is crafted with care to ensure the highest standards of quality.",
+        "secondary": "We are passionate about integrating the latest technologies and trends, including interactive animations and mobile-first strategies."
+      },
+      "tags": [
+        ["Innovations", "Excellence", "Creativity"],
+        ["Experience", "Competence", "Passion"]
+      ]
+    },
+    "parallaxDivider": {
+      "ctaLabel": "Let's meet",
+      "ctaHref": "/team",
+      "captionText": "Small but powerful team",
+      "captionHref": "/team",
+      "captionCursorText": "Our Team"
+    },
+    "blogPreview": {
+      "headline": "Featured\nnews",
+      "ctaLabel": "News Overview",
+      "ctaHref": "/blog-standard",
+      "captionPrimary": "Inspiring ideas, creative insights, and the latest in design and tech.",
+      "captionSecondary": "Fueling innovation for your digital journey.",
+      "posts": [
+        {
+          "date": "02 February, 2026",
+          "title": "Frontend innovations and user journeys",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-01.webp", "alt": "Blog Preview Image", "width": 1170, "height": 800 },
+          "href": "/blog-article",
+          "cursorText": "Read Post"
+        },
+        {
+          "date": "28 January, 2026",
+          "title": "Branding in creating digital experiences",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-02.webp", "alt": "Blog Preview Image", "width": 1200, "height": 1200 },
+          "href": "/blog-article",
+          "cursorText": "Read Post"
+        },
+        {
+          "date": "15 January, 2026",
+          "title": "Elevating digital workshops with engaging design",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-04.webp", "alt": "Blog Preview Image", "width": 853, "height": 1280 },
+          "href": "/blog-article",
+          "cursorText": "Read Post"
+        },
+        {
+          "date": "03 January, 2026",
+          "title": "Designing for the future of interactive digital spaces",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-03.webp", "alt": "Blog Preview Image", "width": 1423, "height": 800 },
+          "href": "/blog-article",
+          "cursorText": "Read Post"
+        }
+      ]
+    },
+    "ctaWithMarquee": {
+      "ctaLabel": "Write a line",
+      "ctaHref": "/contact",
+      "headline": "Let's talk about your project",
+      "headlineHref": "/contact",
+      "headlineCursorText": "Contact Us",
+      "marqueeItems": [
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "alt": "", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "alt": "", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "alt": "", "width": 800, "height": 1200 } },
+        { "tag": "Digital Art", "image": { "src": "/img/cta/mar_06.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "Packaging", "image": { "src": "/img/cta/mar_07.webp", "alt": "", "width": 1200, "height": 900 } },
+        { "tag": "Motion", "image": { "src": "/img/cta/mar_08.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_09.webp", "alt": "", "width": 800, "height": 1200 } },
+        { "tag": "Video Production", "image": { "src": "/img/cta/mar_10.webp", "alt": "", "width": 1200, "height": 873 } },
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "alt": "", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "alt": "", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "alt": "", "width": 800, "height": 1200 } }
+      ]
+    }
+  }
+}

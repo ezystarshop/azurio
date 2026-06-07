@@ -1,0 +1,247 @@
+{
+  "metadata": {
+    "title": "Index Digital Designer | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "hero": {
+      "subtitle": {
+        "label": "Let's Chat",
+        "href": "/contact"
+      },
+      "title": {
+        "lines": ["Creative digital designer", "based in Odesa"],
+        "href": "/contact",
+        "cursorText": "Let's Chat"
+      },
+      "objects": [
+        { "src": "/img/hero/600x600_01.webp", "alt": "Azurio Template Inertia Object", "width": 600, "height": 600 },
+        { "src": "/img/hero/600x600_02.webp", "alt": "Azurio Template Inertia Object", "width": 600, "height": 600 },
+        { "src": "/img/hero/600x600_03.webp", "alt": "Azurio Template Inertia Object", "width": 600, "height": 600 },
+        { "src": "/img/hero/600x600_04.webp", "alt": "Azurio Template Inertia Object", "width": 600, "height": 600 },
+        { "src": "/img/hero/600x600_05.webp", "alt": "Azurio Template Inertia Object", "width": 600, "height": 600 }
+      ],
+      "marqueeLogos": [
+        { "alt": "Azurio Template Logo Example", "src": "/img/brands/angular.svg", "width": 200, "height": 49 },
+        { "alt": "Azurio Template Logo Example", "src": "/img/brands/behance.svg", "width": 2499, "height": 464 },
+        { "alt": "Azurio Template Logo Example", "src": "/img/brands/codeninja.svg", "width": 223, "height": 34 },
+        { "alt": "Azurio Template Logo Example", "src": "/img/brands/crewai.svg", "width": 200, "height": 53 },
+        { "alt": "Azurio Template Logo Example", "src": "/img/brands/deepseek.svg", "width": 665, "height": 148 },
+        { "alt": "Azurio Template Logo Example", "src": "/img/brands/dribbble.svg", "width": 200, "height": 56 },
+        { "alt": "Azurio Template Logo Example", "src": "/img/brands/envato.svg", "width": 700, "height": 169 },
+        { "alt": "Azurio Template Logo Example", "src": "/img/brands/logitech.svg", "width": 200, "height": 60 },
+        { "alt": "Azurio Template Logo Example", "src": "/img/brands/smartlook.svg", "width": 149, "height": 24 },
+        { "alt": "Azurio Template Logo Example", "src": "/img/brands/mozilla.svg", "width": 200, "height": 48 }
+      ]
+    },
+    "aboutTeaser": {
+      "cta": {
+        "label": "I make",
+        "href": "/about-me"
+      },
+      "captions": [
+        {
+          "parts": [
+            { "type": "text", "value": "Innovative" },
+            { "type": "icon", "src": "/img/icons/fire.svg", "alt": "Azurio Icon", "width": 9, "height": 9 },
+            { "type": "text", "value": "designs" }
+          ]
+        },
+        {
+          "parts": [
+            { "type": "text", "value": "Visuals" },
+            { "type": "text", "value": "sparking" },
+            { "type": "text", "value": "emotion" }
+          ]
+        },
+        {
+          "parts": [
+            { "type": "text", "value": "Creative" },
+            { "type": "icon", "src": "/img/icons/lightning-bolt-2.svg", "alt": "Azurio Icon", "width": 9, "height": 9 },
+            { "type": "text", "value": "experiences" }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "/img/illustrations/about01.webp",
+          "alt": "Azurio Image",
+          "width": 800,
+          "height": 534,
+          "date": "28 February, 2026"
+        },
+        {
+          "src": "/img/illustrations/about02.webp",
+          "alt": "Azurio Image",
+          "width": 918,
+          "height": 1200,
+          "title": "Working with my assistant",
+          "date": "28 February, 2026"
+        },
+        {
+          "src": "/img/illustrations/about03.webp",
+          "alt": "Azurio Image",
+          "width": 800,
+          "height": 534,
+          "date": "28 February, 2026"
+        }
+      ]
+    },
+    "projectsShowcase": {
+      "projects": [
+        {
+          "titleLines": ["Editorial", "illustrations set"],
+          "bgImageSrc": "/img/works/1920x1280_pr01.webp",
+          "cardImageSrc": "/img/works/700x700_pr01.webp",
+          "cardImageAlt": "Editorial illustrations project preview",
+          "cursorText": "View Work",
+          "href": "/project-details",
+          "tags": ["Design", "Illustrations", "Packaging", "Marketing"]
+        },
+        {
+          "titleLines": ["Interactive", "concept"],
+          "bgImageSrc": "/img/works/1920x1280_pr02.webp",
+          "cardImageSrc": "/img/works/700x700_pr02.webp",
+          "cardImageAlt": "Interactive concept project preview",
+          "cursorText": "Behance",
+          "href": "/project-details",
+          "tags": ["UI/UX", "Development", "Brand", "Web App"]
+        },
+        {
+          "titleLines": ["Creative", "studio template"],
+          "bgImageSrc": "/img/works/1920x1280_pr03.webp",
+          "cardImageSrc": "/img/works/700x700_pr03.webp",
+          "cardImageAlt": "Creative studio template project preview",
+          "cursorText": "View Work",
+          "href": "/project-details",
+          "tags": ["Design", "Illustrations", "Packaging", "Marketing"]
+        }
+      ]
+    },
+    "projectsList": {
+      "sectionTitle": {
+        "lines": ["Projects", "archive"]
+      },
+      "sectionCaption": {
+        "lead": "I helped 20+ brands, agencies and creatives to",
+        "highlight": "elevate their online presence."
+      },
+      "projects": [
+        {
+          "niche": "Tech",
+          "title": "Creative",
+          "titleHighlight": ["studio", "template"],
+          "tags": ["Brand", "Marketing", "Website"],
+          "date": { "month": "February", "year": "2026" },
+          "cursorImage": "/img/works/showcase-archive/500x500_pr01.webp",
+          "cursorText": "View Work",
+          "href": "/project-details"
+        },
+        {
+          "niche": "Fashion",
+          "title": "Editorial",
+          "titleHighlight": ["illustrations set"],
+          "tags": ["Midjourney", "Illustrations", "Design"],
+          "date": { "month": "January", "year": "2026" },
+          "cursorImage": "/img/works/showcase-archive/500x500_pr02.webp",
+          "cursorText": "View Work",
+          "href": "/project-details"
+        },
+        {
+          "niche": "Pets",
+          "title": "Interactive",
+          "titleHighlight": ["media", "concept"],
+          "tags": ["Brand", "Social Media", "Packaging"],
+          "date": { "month": "December", "year": "2025" },
+          "cursorImage": "/img/works/showcase-archive/500x500_pr03.webp",
+          "cursorText": "View Work",
+          "href": "/project-details"
+        }
+      ],
+      "allWorksLink": {
+        "label": "All Works",
+        "href": "/works-default",
+        "cursorText": "All Works",
+        "mainImage": {
+          "src": "/img/works/800x450_all03.webp",
+          "alt": "Project Preview Image",
+          "width": 800,
+          "height": 450
+        },
+        "hoverImages": [
+          { "src": "/img/works/800x450_all02.webp", "alt": "Project Preview Image", "width": 800, "height": 450 },
+          { "src": "/img/works/800x450_all01.webp", "alt": "Project Preview Image", "width": 800, "height": 450 },
+          { "src": "/img/works/800x450_all04.webp", "alt": "Project Preview Image", "width": 800, "height": 450 },
+          { "src": "/img/works/800x450_all05.webp", "alt": "Project Preview Image", "width": 800, "height": 450 },
+          { "src": "/img/works/800x450_all06.webp", "alt": "Project Preview Image", "width": 800, "height": 450 }
+        ]
+      }
+    },
+    "parallaxDividerImage": {
+      "image": {
+        "src": "/img/illustrations/1920x1080_divider-01.webp",
+        "alt": "",
+        "scale": 1.4,
+        "speed": 1.5
+      }
+    },
+    "servicesList": {
+      "sectionTitle": "Intersection of art & technology",
+      "allServicesLink": {
+        "label": "All Services",
+        "href": "/services"
+      },
+      "services": [
+        {
+          "number": "[01]",
+          "title": "Graphic design",
+          "description": "I create visually compelling designs that enhance user experience. I make sure your brand's visuals resonate with your audience.",
+          "cursorImage": "/img/services/500x500_s01.webp",
+          "href": "/services"
+        },
+        {
+          "number": "[02]",
+          "title": "Brand identity",
+          "description": "From logo design to comprehensive brand strategies, I ensure your business stands out with a unique visual identity and consistent messaging across all touchpoints.",
+          "cursorImage": "/img/services/500x500_s02.webp",
+          "href": "/services"
+        },
+        {
+          "number": "[03]",
+          "title": "Creative development",
+          "description": "I build high-performance websites and applications using modern technologies. My solutions are designed to be scalable and functional for optimal performance.",
+          "cursorImage": "/img/services/500x500_s03.webp",
+          "href": "/services"
+        },
+        {
+          "number": "[04]",
+          "title": "Digital marketing",
+          "description": "SEO and content marketing, social media management and paid campaigns - I can help you reach and engage your target audience effectively.",
+          "cursorImage": "/img/services/500x500_s04.webp",
+          "href": "/services"
+        }
+      ]
+    },
+    "ctaWithMarquee": {
+      "cta": {
+        "buttonLabel": "Write a line",
+        "buttonHref": "/contact",
+        "heading": "Let's talk about your project",
+        "cursorText": "Contact Me",
+        "headingHref": "/contact"
+      },
+      "marqueeItems": [
+        { "tag": "Photography", "src": "/img/cta/mar_01.webp", "alt": "", "width": 1200, "height": 1200 },
+        { "tag": "3D Models", "src": "/img/cta/mar_02.webp", "alt": "", "width": 1200, "height": 685 },
+        { "tag": "Development", "src": "/img/cta/mar_03.webp", "alt": "", "width": 700, "height": 700 },
+        { "tag": "Illustrations", "src": "/img/cta/mar_04.webp", "alt": "", "width": 737, "height": 1200 },
+        { "tag": "Fashion", "src": "/img/cta/mar_05.webp", "alt": "", "width": 800, "height": 1200 },
+        { "tag": "Digital Art", "src": "/img/cta/mar_06.webp", "alt": "", "width": 1200, "height": 1200 },
+        { "tag": "Packaging", "src": "/img/cta/mar_07.webp", "alt": "", "width": 1200, "height": 900 },
+        { "tag": "Motion", "src": "/img/cta/mar_08.webp", "alt": "", "width": 737, "height": 1200 },
+        { "tag": "Illustrations", "src": "/img/cta/mar_09.webp", "alt": "", "width": 800, "height": 1200 },
+        { "tag": "Video Production", "src": "/img/cta/mar_10.webp", "alt": "", "width": 1200, "height": 873 }
+      ]
+    }
+  }
+}

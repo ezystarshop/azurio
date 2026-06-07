@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "title": "Blog Standard | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "innerHeadline": {
+      "breadcrumbs": [
+        { "label": "Home", "href": "/" },
+        { "label": "Insights", "current": true }
+      ],
+      "title": "Journal",
+      "titleSup": "(34)",
+      "subtitle": "Dive into the latest trends, uncover industry insights, explore practical advice designed to thrive in the ever-evolving digital landscape.",
+      "tags": [
+        "Midjourney",
+        "AI",
+        "Editorial",
+        "Design",
+        "Web Experience",
+        "Branding",
+        "UI/UX",
+        "Frontend",
+        "Motion"
+      ]
+    },
+    "blog": {
+      "featuredPost": {
+        "href": "/blog-article",
+        "image": {
+          "src": "/img/blog/1400x900_pf-01.webp",
+          "alt": "Featured Post Thumb",
+          "width": 1400,
+          "height": 900
+        },
+        "date": "January 06, 2026",
+        "readTime": "5min read",
+        "categories": ["Midjourney", "Motion", "Editorial"],
+        "title": "My journey into the future of art",
+        "excerpt": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design."
+      },
+      "posts": [
+        {
+          "href": "/blog-article",
+          "cursorImage": "/img/blog/preview/500x500_pr01.webp",
+          "tags": ["Press", "Insights"],
+          "readTime": "5 mins",
+          "title": "Frontend innovations and user journeys",
+          "author": "John Lemon",
+          "date": "02 February, 2026",
+          "excerpt": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design."
+        },
+        {
+          "href": "/blog-article",
+          "cursorImage": "/img/blog/preview/500x500_pr02.webp",
+          "tags": ["News", "Insights"],
+          "readTime": "3 mins",
+          "title": "Elevating digital workshops with engaging design",
+          "author": "Jenny Pineapple",
+          "date": "28 January, 2026",
+          "excerpt": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design."
+        },
+        {
+          "href": "/blog-article",
+          "cursorImage": "/img/blog/preview/500x500_pr03.webp",
+          "tags": ["3D", "Design", "Digital Workshop"],
+          "readTime": "5 mins",
+          "title": "Crafting immersive 3d worlds with modern tools",
+          "author": "John Lemon",
+          "date": "15 January, 2026",
+          "excerpt": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design."
+        },
+        {
+          "href": "/blog-article",
+          "cursorImage": "/img/blog/preview/500x500_pr04.webp",
+          "tags": ["Motion Design", "Workshop"],
+          "readTime": "3 mins",
+          "title": "Bringing ideas to life with motion design and creativity",
+          "author": "Jenny Pineapple",
+          "date": "03 January, 2026",
+          "excerpt": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design."
+        },
+        {
+          "href": "/blog-article",
+          "cursorImage": "/img/blog/preview/500x500_pr05.webp",
+          "tags": ["Web Design", "Branding", "UI"],
+          "readTime": "7 mins",
+          "title": "Mastering the art of minimalist web design with impact",
+          "author": "John Lemon",
+          "date": "21 December, 2025",
+          "excerpt": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design."
+        }
+      ],
+      "pagination": {
+        "prevLabel": "Prev",
+        "nextLabel": "Next",
+        "pages": [
+          { "label": "01", "active": false },
+          { "label": "02", "active": true },
+          { "label": "03", "active": false }
+        ]
+      },
+      "sidebar": {
+        "search": {
+          "placeholder": "Search"
+        },
+        "categories": {
+          "title": "/ Discover",
+          "items": [
+            { "label": "Design", "count": "07" },
+            { "label": "Development", "count": "10" },
+            { "label": "Digital Marketing", "count": "05" },
+            { "label": "Technology", "count": "12" },
+            { "label": "Case Studies", "count": "05" },
+            { "label": "Trends", "count": "03" }
+          ]
+        },
+        "latestPosts": {
+          "title": "/ Latest posts",
+          "items": [
+            {
+              "href": "/blog-article",
+              "image": { "src": "/img/blog/300x300_rp-01.webp", "alt": "Recent Post Preview", "width": 300, "height": 300 },
+              "tags": ["Press", "Insights"],
+              "title": "Mastering the art of minimalist web design with impact"
+            },
+            {
+              "href": "/blog-article",
+              "image": { "src": "/img/blog/300x300_rp-02.webp", "alt": "Recent Post Preview", "width": 300, "height": 300 },
+              "tags": ["News", "Tech"],
+              "title": "Designing for the future of interactive digital spaces"
+            },
+            {
+              "href": "/blog-article",
+              "image": { "src": "/img/blog/300x300_rp-03.webp", "alt": "Recent Post Preview", "width": 300, "height": 300 },
+              "tags": ["3D Art", "Motion"],
+              "title": "Crafting immersive 3d worlds with modern tools"
+            }
+          ]
+        },
+        "ad": {
+          "image": { "src": "/img/blog/1200x1320_ad-01.webp", "alt": "Ad Image", "width": 1200, "height": 1320 },
+          "tag": "Sponsored",
+          "href": "#0"
+        },
+        "about": {
+          "title": "/ About",
+          "description": "Dive into the latest trends, uncover valuable industry insights, and explore practical advice."
+        },
+        "socials": {
+          "title": "/ Ecosystem",
+          "items": [
+            { "label": "Dribbble", "href": "https://dribbble.com/" },
+            { "label": "Behance", "href": "https://www.behance.net/" },
+            { "label": "Instagram", "href": "https://www.instagram.com/" },
+            { "label": "Github", "href": "https://github.com/" },
+            { "label": "Codepen", "href": "https://codepen.io/" },
+            { "label": "Figma Community", "href": "https://www.figma.com/community" }
+          ]
+        }
+      }
+    },
+    "ctaWithMarquee": {
+      "ctaLabel": "Write a line",
+      "ctaHref": "/contact",
+      "heading": "Let's talk about your project",
+      "headingHref": "/contact",
+      "marqueeItems": [
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "alt": "", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "alt": "", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "alt": "", "width": 800, "height": 1200 } },
+        { "tag": "Digital Art", "image": { "src": "/img/cta/mar_06.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "Packaging", "image": { "src": "/img/cta/mar_07.webp", "alt": "", "width": 1200, "height": 900 } },
+        { "tag": "Motion", "image": { "src": "/img/cta/mar_08.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_09.webp", "alt": "", "width": 800, "height": 1200 } },
+        { "tag": "Video Production", "image": { "src": "/img/cta/mar_10.webp", "alt": "", "width": 1200, "height": 873 } },
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "alt": "", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "alt": "", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "alt": "", "width": 800, "height": 1200 } }
+      ]
+    }
+  }
+}

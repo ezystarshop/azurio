@@ -1,0 +1,113 @@
+{
+  "metadata": {
+    "title": "Services | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "innerHeadline": {
+      "breadcrumbs": [
+        { "label": "Home", "href": "/" },
+        { "label": "Services", "current": true }
+      ],
+      "title": "New standards in digital excellence",
+      "primaryLink": { "label": "Services", "targetId": "services" },
+      "secondaryLink": { "label": "Scroll to explore", "targetId": "services" },
+      "backgroundVideo": {
+        "poster": "video/1280x720_stone-geometry-banner.webp",
+        "sources": [
+          { "type": "video/mp4", "src": "video/1280x720_stone-geometry.mp4" },
+          { "type": "video/webm", "src": "video/1280x720_stone-geometry.webm" }
+        ]
+      }
+    },
+    "servicesDescriptionStack": {
+      "imageAlt": "Azurio Template Sample Image",
+      "imageWidth": 1200,
+      "imageHeight": 1300,
+      "cards": [
+        {
+          "subtitle": "01 / Services",
+          "title": "Innovative design",
+          "tags": ["UI/UX", "Web design", "Applications", "Print design", "Packaging", "Motion", "3D models"],
+          "image": "/img/services/services-stack/s01.webp",
+          "description": "We create visually compelling designs that enhance user experience. From UI/UX design to stunning websites, mobile apps, and print materials, we make sure your brand's visuals resonate with your audience."
+        },
+        {
+          "subtitle": "02 / Services",
+          "title": "Creative development",
+          "tags": ["Frontend", "Interactions", "Backend", "E-Commerce", "Mobile Apps", "Maintenance", "Support"],
+          "image": "/img/services/services-stack/s02.webp",
+          "description": "We build high-performance websites and applications using modern technologies. Our solutions are designed to be scalable and functional for optimal performance."
+        },
+        {
+          "subtitle": "03 / Services",
+          "title": "Brand Identity",
+          "tags": ["Brand strategy", "Logo design", "Guidelines", "Visual identity", "Rebranding"],
+          "image": "/img/services/services-stack/s03.webp",
+          "description": "From logo design to comprehensive brand strategies, we ensure your business stands out with a unique visual identity and consistent messaging across all touchpoints."
+        },
+        {
+          "subtitle": "04 / Services",
+          "title": "Marketing solutions",
+          "tags": ["Strategy", "Social media", "SEO Optimization", "Email", "Campaigns"],
+          "image": "/img/services/services-stack/s04.webp",
+          "description": "We develop and execute tailored digital marketing strategies. SEO and content marketing, social media management and paid campaigns - we help you reach and engage your target audience effectively."
+        }
+      ]
+    },
+    "parallaxDividerImage": {
+      "imageClass": "divider-image-6"
+    },
+    "blogPreview": {
+      "title": "Our featured insights",
+      "caption": "Inspiring ideas, creative insights, and the latest in design and tech. Fueling innovation for your digital journey.",
+      "overviewLink": { "label": "News Overview", "href": "/blog-standard" },
+      "posts": [
+        {
+          "date": "02 February, 2026",
+          "title": "Frontend innovations and user journeys",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-01.webp", "alt": "Blog Preview Image", "width": 1170, "height": 800 },
+          "tags": ["UI/UX", "Development", "Insights"]
+        },
+        {
+          "date": "28 January, 2026",
+          "title": "Branding in creating digital experiences",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-02.webp", "alt": "Blog Preview Image", "width": 1200, "height": 1200 },
+          "tags": ["Concept", "Editorial", "Event"]
+        },
+        {
+          "date": "15 January, 2026",
+          "title": "Designing for the future of interactive digital spaces",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-03.webp", "alt": "Blog Preview Image", "width": 1423, "height": 800 },
+          "tags": ["Midjourney", "News", "Editorial"]
+        }
+      ]
+    },
+    "ctaWithMarquee": {
+      "buttonLabel": "Write a line",
+      "buttonHref": "/contact",
+      "heading": "Let's talk about your project",
+      "headingHref": "/contact",
+      "marqueeItems": [
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "alt": "", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "alt": "", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "alt": "", "width": 800, "height": 1200 } },
+        { "tag": "Digital Art", "image": { "src": "/img/cta/mar_06.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "Packaging", "image": { "src": "/img/cta/mar_07.webp", "alt": "", "width": 1200, "height": 900 } },
+        { "tag": "Motion", "image": { "src": "/img/cta/mar_08.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_09.webp", "alt": "", "width": 800, "height": 1200 } },
+        { "tag": "Video Production", "image": { "src": "/img/cta/mar_10.webp", "alt": "", "width": 1200, "height": 873 } },
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "alt": "", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "alt": "", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "alt": "", "width": 800, "height": 1200 } }
+      ]
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "title": "Blog Article | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "blogArticle": {
+      "breadcrumbs": [
+        { "label": "Home", "href": "/" },
+        { "label": "Insights", "href": "/blog-standard" },
+        { "label": "My journey into the future of art", "current": true }
+      ],
+      "article": {
+        "tags": ["Midjourney", "AI", "Editorial"],
+        "title": "My journey into the future of art",
+        "date": "January 06, 2026",
+        "readTime": "5min read",
+        "thumbnail": {
+          "src": "/img/blog/article/1920x1200_ar-01.webp",
+          "alt": "Article Thumbnail",
+          "width": 1920,
+          "height": 1200
+        },
+        "intro": [
+          {
+            "type": "excerpt",
+            "text": "As a digital illustrator, I've always been fascinated by the intersection of art and technology. Recently, I decided to dive into the world of artificial intelligence (AI) to see how it could help me create commercial illustrations more efficiently and creatively."
+          },
+          {
+            "type": "paragraph",
+            "text": "The idea of working alongside AI felt both exciting and intimidating. Could a machine truly assist in producing work that matches the nuances of human creativity? With curiosity as my guide, I set out to explore the capabilities of these tools and see how they could enhance my artistic process."
+          }
+        ],
+        "tableOfContents": {
+          "title": "/ Table of contents:",
+          "items": [
+            { "id": "chapter-01", "label": "The Experiment Begins" },
+            { "id": "chapter-02", "label": "What I Learned" },
+            { "id": "chapter-03", "label": "How I Used AI in My Workflow" },
+            { "id": "chapter-04", "label": "The Challenges" },
+            { "id": "chapter-05", "label": "Why I'll Keep Using AI" },
+            { "id": "chapter-06", "label": "Final Thoughts" }
+          ]
+        },
+        "chapters": [
+          {
+            "id": "chapter-01",
+            "heading": "The Experiment Begins",
+            "paragraphs": [
+              "The idea was simple: could AI tools like MidJourney, DALL·E, or Stable Diffusion become valuable collaborators in my creative process? I wanted to see if these cutting-edge technologies could help me produce high-quality illustrations that met the expectations of my clients. With a mix of excitement and skepticism, I decided to dive in and put these tools to the test."
+            ],
+            "quote": {
+              "text": "AI didn't replace my creativity. It amplified it, unlocking possibilities I hadn't even imagined.",
+              "cite": "/ Alex Walker"
+            },
+            "after": [
+              "At first, using AI felt like learning a new language. Experimenting with prompts and settings was a mix of trial and error, but it quickly became clear that these tools can be useful. What surprised me most was how seamlessly AI could complement my existing workflow, turning vague ideas into great visuals in ways I hadn't expected."
+            ]
+          },
+          {
+            "id": "chapter-02",
+            "heading": "What I Learned",
+            "paragraphs": [
+              "Here are the top three things I discovered during this process:"
+            ],
+            "orderedList": [
+              {
+                "label": "AI is fast and powerful",
+                "subItems": [
+                  "It generates complex visuals in minutes.",
+                  "Great for quick brainstorming."
+                ]
+              },
+              {
+                "label": "It's not always perfect",
+                "subItems": [
+                  "AI struggles with style consistency.",
+                  "It can take time to refine results to match a vision."
+                ]
+              },
+              {
+                "label": "It raises ethical questions",
+                "subItems": [
+                  "Who owns the artwork?",
+                  "Is AI-generated content truly “original”?"
+                ]
+              }
+            ],
+            "images": [
+              {
+                "src": "/img/blog/article/1920x1280_img-01.webp",
+                "alt": "Article Image",
+                "width": 1920,
+                "height": 1280,
+                "tag": "AI generated image"
+              }
+            ]
+          },
+          {
+            "id": "chapter-03",
+            "heading": "How I Used AI in My Workflow",
+            "paragraphs": [
+              "AI didn't take over my process—it became part of my toolbox. Here's how:"
+            ],
+            "subSections": [
+              {
+                "heading": "Brainstorming",
+                "text": "AI generated ideas and mood boards, saving hours of initial concepting and accelerating the creative process. This allowed for more time to refine and perfect the final designs."
+              },
+              {
+                "heading": "Textures",
+                "text": "AI created intricate backgrounds and patterns, significantly enhancing the visual appeal of illustrations and designs. It offered unique styles and elements that would have taken hours to craft manually."
+              },
+              {
+                "heading": "Pitching",
+                "text": "AI helped visualize ideas quickly for clients, improving presentations and making concepts more tangible. The efficiency and clarity it provided led to faster client approvals and feedback."
+              }
+            ],
+            "images": [
+              {
+                "src": "/img/blog/article/1200x1200_img-01.webp",
+                "alt": "Article Image",
+                "width": 1200,
+                "height": 1200,
+                "tag": "AI generated pattern"
+              },
+              {
+                "src": "/img/blog/article/1200x1200_img-02.webp",
+                "alt": "Article Image",
+                "width": 1200,
+                "height": 1200,
+                "tag": "AI generated image"
+              }
+            ]
+          },
+          {
+            "id": "chapter-04",
+            "heading": "The Challenges",
+            "paragraphs": [
+              "Creative Control. I wanted to create a forest scene, but the AI kept adding random elements like futuristic buildings.",
+              "Style Consistency. AI excels at individual pieces, but creating a cohesive set for branding is tricky.",
+              "Time Spent Tweaking. Despite its speed, AI still required adjustments to meet client expectations."
+            ]
+          },
+          {
+            "id": "chapter-05",
+            "heading": "Why I'll Keep Using AI",
+            "paragraphs": [
+              "AI tools like MidJourney and Stable Diffusion don't replace illustrators. Instead, they:"
+            ],
+            "links": [
+              { "label": "MidJourney", "href": "https://www.midjourney.com/home" },
+              { "label": "Stable Diffusion", "href": "https://stablediffusionweb.com/" }
+            ],
+            "unorderedList": [
+              "Provide inspiration when you hit creative blocks;",
+              "Help with time-consuming tasks like creating textures;",
+              "Push creative boundaries, inspiring new styles and techniques."
+            ]
+          },
+          {
+            "id": "chapter-06",
+            "heading": "Final Thoughts",
+            "paragraphs": [
+              "AI in illustration isn't the end of creativity—it's the start of a new era. If you're an illustrator considering AI, here's my advice:"
+            ],
+            "unorderedList": [
+              { "label": "Experiment:", "text": "Try different tools and see what works for you;" },
+              { "label": "Adapt:", "text": "Use AI to complement your skills, not replace them;" },
+              { "label": "Stay Original:", "text": "Your unique touch is what makes your art special." }
+            ]
+          }
+        ],
+        "author": {
+          "avatar": {
+            "src": "/img/avatars/300x300_ava-06.webp",
+            "alt": "Avatar",
+            "width": 300,
+            "height": 300
+          },
+          "name": "Johanna Cherry",
+          "position": "Brand Identity Expert",
+          "socials": [
+            { "label": "LinkedIn", "href": "https://www.linkedin.com/" },
+            { "label": "Behance", "href": "https://www.behance.net/" }
+          ],
+          "bio": "With years of experience blending creativity and strategy, she helps businesses stand out and connect with their audiences on a deeper level. When not designing, Johanna explores emerging trends in branding and shares her insights with the creative community."
+        },
+        "navigation": {
+          "prev": {
+            "label": "Prev",
+            "title": "Designing for the future of interactive digital spaces",
+            "href": "#0"
+          },
+          "next": {
+            "label": "Next",
+            "title": "Mastering the art of minimalist web design with impact",
+            "href": "#0"
+          }
+        },
+        "comments": {
+          "title": "3 Comments",
+          "items": [
+            {
+              "avatar": { "src": "/img/avatars/300x300_ava-03.webp", "alt": "Comment Avatar", "width": 300, "height": 300 },
+              "date": "28 January, 2026",
+              "name": "Lea Tomato",
+              "text": "AI-generated art is impressive, but I feel like it takes away the human touch. Illustration is about personal expression, and no algorithm can truly replace that.",
+              "replies": [
+                {
+                  "avatar": { "src": "/img/avatars/300x300_ava-04.webp", "alt": "Comment Avatar", "width": 300, "height": 300 },
+                  "date": "28 January, 2026",
+                  "name": "Patrick Pineapple",
+                  "text": "I get your point, Lea, but I think AI is more of a tool than a replacement. It speeds up workflows and helps artists experiment with new ideas they might not have considered before."
+                }
+              ]
+            },
+            {
+              "avatar": { "src": "/img/avatars/300x300_ava-02.webp", "alt": "Comment Avatar", "width": 300, "height": 300 },
+              "date": "01 February, 2026",
+              "name": "Mary Cucumber",
+              "text": "As a designer, I've started using AI in my work, and it's actually helped me focus more on creativity. It handles the repetitive tasks, so I can put more time into refining concepts and storytelling."
+            }
+          ],
+          "respond": {
+            "title": "What do you think?",
+            "description": "Please leave a reply. Your email address will not be published. Required fields are marked *",
+            "fields": [
+              { "name": "Name", "placeholder": "Your name*", "type": "text", "required": true },
+              { "name": "Company", "placeholder": "Your Email*", "type": "text" },
+              { "name": "Message", "placeholder": "Message*", "type": "textarea", "required": true }
+            ],
+            "submitLabel": "Post Comment"
+          }
+        }
+      }
+    },
+    "moreOnTopic": {
+      "title": "More on topic",
+      "ctaLabel": "All Articles",
+      "ctaHref": "/blog-standard",
+      "posts": [
+        {
+          "date": "15 January, 2026",
+          "title": "Frontend innovations and user journeys",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-01.webp", "alt": "Blog Preview Image", "width": 1170, "height": 800 },
+          "tags": ["UI/UX", "Development", "Insights"]
+        },
+        {
+          "date": "28 January, 2026",
+          "title": "Branding in creating digital experiences",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-02.webp", "alt": "Blog Preview Image", "width": 1200, "height": 1200 },
+          "tags": ["Concept", "Editorial", "Event"]
+        },
+        {
+          "date": "02 February, 2026",
+          "title": "Designing for the future of interactive digital spaces",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-03.webp", "alt": "Blog Preview Image", "width": 1423, "height": 800 },
+          "tags": ["Midjourney", "News", "Editorial"]
+        }
+      ]
+    },
+    "ctaWithMarquee": {
+      "ctaLabel": "Write a line",
+      "ctaHref": "/contact",
+      "heading": "Let's talk about your project",
+      "headingHref": "/contact",
+      "marqueeItems": [
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "alt": "", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "alt": "", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "alt": "", "width": 800, "height": 1200 } },
+        { "tag": "Digital Art", "image": { "src": "/img/cta/mar_06.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "Packaging", "image": { "src": "/img/cta/mar_07.webp", "alt": "", "width": 1200, "height": 900 } },
+        { "tag": "Motion", "image": { "src": "/img/cta/mar_08.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_09.webp", "alt": "", "width": 800, "height": 1200 } },
+        { "tag": "Video Production", "image": { "src": "/img/cta/mar_10.webp", "alt": "", "width": 1200, "height": 873 } },
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "alt": "", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "alt": "", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "alt": "", "width": 800, "height": 1200 } }
+      ]
+    }
+  }
+}

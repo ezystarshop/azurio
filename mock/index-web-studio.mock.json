@@ -1,0 +1,226 @@
+{
+  "metadata": {
+    "title": "Index Web Studio | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "hero": {
+      "allWorkButton": { "label": "All Work", "href": "/works-grid" },
+      "scrollCta": { "label": "Scroll to explore", "targetId": "about" },
+      "slides": [
+        {
+          "src": "/img/hero/1920x1200_h03.webp",
+          "alt": "Azurio Template Sample Image",
+          "name": "Solei",
+          "description": "Interactive concept",
+          "descriptionAccent": "powered by AI",
+          "href": "/project-details",
+          "cursorText": "View Work"
+        },
+        {
+          "src": "/img/hero/1920x1200_h04.webp",
+          "alt": "Azurio Template Sample Image",
+          "name": "Azurio",
+          "description": "Digital agency & personal portfolio",
+          "descriptionAccent": "React Nextjs Template",
+          "href": "/project-details",
+          "cursorText": "View Work"
+        },
+        {
+          "src": "/img/hero/1920x1200_h05.webp",
+          "alt": "Azurio Template Sample Image",
+          "name": "Sunset",
+          "description": "Editorial Midjourney",
+          "descriptionAccent": "illustrations set",
+          "href": "/project-details",
+          "cursorText": "View Work"
+        }
+      ]
+    },
+    "aboutMission": {
+      "studioButton": { "label": "The Studio", "href": "/about-us" },
+      "heading": "Mission",
+      "caption": {
+        "primary": "Web design is evolving rapidly, and I strive to stay ahead. Emerging tools and technologies enable me to create visually stunning and seamlessly functional websites.",
+        "secondary": "Technologies enable me to create visually stunning and seamlessly functional websites. Enable me to create visually stunning and seamlessly functional websites."
+      },
+      "fullwidthText": "Azurio"
+    },
+    "selectedWork": {
+      "title": "Selected work",
+      "caption": {
+        "primary": "We helped 20+ brands, agencies and creatives to",
+        "secondary": "elevate their online presence."
+      },
+      "projects": [
+        {
+          "href": "/project-details",
+          "cursorImage": "/img/works/showcase-archive/500x500_pr01.webp",
+          "cursorText": "View Work",
+          "niche": "Tech",
+          "titleLead": "Creative",
+          "titleAccent": "studio template",
+          "tags": ["Brand", "Marketing", "Website"],
+          "date": { "month": "February", "year": "2026" }
+        },
+        {
+          "href": "/project-details",
+          "cursorImage": "/img/works/showcase-archive/500x500_pr02.webp",
+          "cursorText": "View Work",
+          "niche": "Fashion",
+          "titleLead": "Editorial",
+          "titleAccent": "illustrations set",
+          "tags": ["Midjourney", "Illustrations", "Design"],
+          "date": { "month": "January", "year": "2026" }
+        },
+        {
+          "href": "/project-details",
+          "cursorImage": "/img/works/showcase-archive/500x500_pr03.webp",
+          "cursorText": "View Work",
+          "niche": "Pets",
+          "titleLead": "Interactive",
+          "titleAccent": "media concept",
+          "tags": ["Brand", "Social Media", "Packaging"],
+          "date": { "month": "January", "year": "2026" }
+        }
+      ],
+      "allWorksLink": {
+        "buttonLabel": "All Works",
+        "href": "/works-default",
+        "cursorText": "All Works",
+        "images": [
+          "/img/works/800x450_all03.webp",
+          "/img/works/800x450_all02.webp",
+          "/img/works/800x450_all01.webp",
+          "/img/works/800x450_all04.webp",
+          "/img/works/800x450_all05.webp",
+          "/img/works/800x450_all06.webp"
+        ]
+      }
+    },
+    "servicesStackVideo": {
+      "marqueeWords": ["Design/", "Development/", "Branding/", "eCommerce/", "Marketing/"],
+      "cards": [
+        {
+          "key": "innovative-design",
+          "title": "Innovative design",
+          "titleLines": ["Innovative", "design"],
+          "leftTags": ["UI/UX", "Web design", "Applications", "Print design"],
+          "rightTags": ["Packaging", "Logo design", "Motion", "3D models"],
+          "cursorText": "Know More",
+          "href": "/services",
+          "media": {
+            "type": "video",
+            "poster": "video/1280x720_video-05.webp",
+            "sources": [
+              { "type": "video/mp4", "src": "video/1280x720_video-05.mp4" },
+              { "type": "video/webm", "src": "video/1280x720_video-05.webm" }
+            ]
+          }
+        },
+        {
+          "key": "creative-development",
+          "title": "Creative development",
+          "titleLines": ["Creative", "development"],
+          "leftTags": ["Frontend", "Interactions", "Backend", "E-Commerce"],
+          "rightTags": ["Mobile Apps", "Maintenance", "Updates", "Support"],
+          "cursorText": "Know More",
+          "href": "/services",
+          "media": {
+            "type": "image",
+            "src": "/img/services/services-stack/pr02.webp",
+            "alt": "Project Preview Image",
+            "width": 1920,
+            "height": 1180
+          }
+        },
+        {
+          "key": "brand-identity",
+          "title": "Brand Identity",
+          "titleLines": ["Brand Identity"],
+          "leftTags": ["Brand strategy", "Logo design", "Guidelines"],
+          "rightTags": ["Visual identity", "Rebranding", "Support"],
+          "cursorText": "Know More",
+          "href": "/services",
+          "media": {
+            "type": "image",
+            "src": "/img/services/services-stack/pr03.webp",
+            "alt": "Project Preview Image",
+            "width": 1920,
+            "height": 1180
+          }
+        },
+        {
+          "key": "marketing-solutions",
+          "title": "Marketing solutions",
+          "titleLines": ["Marketing", "solutions"],
+          "leftTags": ["Strategy", "Social media", "SEO"],
+          "rightTags": ["Optimization", "Email", "Campaigns"],
+          "cursorText": "Know More",
+          "href": "/services",
+          "media": {
+            "type": "image",
+            "src": "/img/services/services-stack/pr04.webp",
+            "alt": "Project Preview Image",
+            "width": 1920,
+            "height": 1180
+          }
+        }
+      ]
+    },
+    "process": {
+      "manifest": {
+        "href": "/about-us",
+        "cursorText": "About us",
+        "primary": "We are a creative web agency specializing in innovative design and cutting-edge development.",
+        "secondary": "We help businesses stand out and thrive in the modern landscape."
+      },
+      "processPoints": [
+        {
+          "icon": "ph-crosshair",
+          "title": "Strategy",
+          "description": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design.",
+          "timeline": "1-2 weeks timeline"
+        },
+        {
+          "icon": "ph-bezier-curve",
+          "title": "Design",
+          "description": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design.",
+          "timeline": "~2 weeks timeline"
+        },
+        {
+          "icon": "ph-codesandbox-logo",
+          "title": "Development",
+          "description": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design.",
+          "timeline": "3-4 weeks timeline"
+        }
+      ]
+    },
+    "dividerCursor": {
+      "contactButton": { "label": "Contact", "href": "/contact" },
+      "heading": "Ready for the game changing website?",
+      "headingHref": "/contact",
+      "headingCursorText": "Let's Talk",
+      "gif": {
+        "src": "/img/gifs/nice-thumbs-up.gif",
+        "alt": "Azurio Template Example Image",
+        "width": 640,
+        "height": 440
+      },
+      "cursorTrailImages": [
+        { "src": "/img/cursor-trail-transparent/01_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 400, "height": 521 },
+        { "src": "/img/cursor-trail-transparent/02_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 412, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/03_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 485, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/04_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 530, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/05_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 400, "height": 520 },
+        { "src": "/img/cursor-trail-transparent/06_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 407, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/07_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 400, "height": 480 },
+        { "src": "/img/cursor-trail-transparent/08_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 637, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/09_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 400, "height": 992 }
+      ]
+    },
+    "parallaxDividerImage": {
+      "imageClass": "divider-image-4"
+    }
+  }
+}

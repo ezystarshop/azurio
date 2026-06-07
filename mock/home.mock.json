@@ -1,0 +1,222 @@
+{
+  "metadata": {
+    "title": "Preview | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "hero": {
+      "subtitle": "Next-gen template",
+      "subtitleTargetId": "demo",
+      "title": "Make your work stand out",
+      "titleTargetId": "demo",
+      "titleCursorText": "View Demo",
+      "cursorTrailImages": [
+        { "src": "/img/cursor-trail-transparent/01_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 400, "height": 521 },
+        { "src": "/img/cursor-trail-transparent/02_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 412, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/03_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 485, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/04_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 530, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/05_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 400, "height": 520 },
+        { "src": "/img/cursor-trail-transparent/06_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 407, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/07_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 400, "height": 480 },
+        { "src": "/img/cursor-trail-transparent/08_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 637, "height": 400 },
+        { "src": "/img/cursor-trail-transparent/09_trail.webp", "alt": "Azurio Template Cursor Trail Image", "width": 400, "height": 992 }
+      ]
+    },
+    "demoGrid": {
+      "sectionId": "demo",
+      "items": [
+        {
+          "name": "Branding studio",
+          "href": "/index-branding-studio",
+          "image": { "src": "/img/demo/screens/01.webp", "alt": "Azurio Template Preview Image", "width": 900, "height": 563 },
+          "cursorText": "View Demo",
+          "tags": ["Cards Stack", "Slideshow", "Split Text"]
+        },
+        {
+          "name": "Software development company",
+          "href": "/index-software-development-company",
+          "image": { "src": "/img/demo/screens/02.webp", "alt": "Azurio Template Preview Image", "width": 900, "height": 563 },
+          "cursorText": "View Demo",
+          "tags": ["Zoom Video", "Bento", "Perspective"]
+        },
+        {
+          "name": "Creative agency",
+          "href": "/index-creative-agency",
+          "image": { "src": "/img/demo/screens/03.webp", "alt": "Azurio Template Preview Image", "width": 900, "height": 563 },
+          "cursorText": "View Demo",
+          "tags": ["cursor Trail", "Video Preview", "Services Stack"]
+        },
+        {
+          "name": "Freelancer portfolio",
+          "href": "/index-freelancer-portfolio",
+          "image": { "src": "/img/demo/screens/04.webp", "alt": "Azurio Template Preview Image", "width": 900, "height": 563 },
+          "cursorText": "View Demo",
+          "tags": ["Image Cursor", "Zoom Slides", "Phisics"]
+        },
+        {
+          "name": "Design studio",
+          "href": "/index-design-studio",
+          "image": { "src": "/img/demo/screens/05.webp", "alt": "Azurio Template Preview Image", "width": 900, "height": 563 },
+          "cursorText": "View Demo",
+          "tags": ["Hover Slideshow", "Marquee", "Phisics"]
+        },
+        {
+          "name": "Web developer",
+          "href": "/index-web-developer",
+          "image": { "src": "/img/demo/screens/06.webp", "alt": "Azurio Template Preview Image", "width": 900, "height": 563 },
+          "cursorText": "View Demo",
+          "tags": ["Sticky Block", "Slideshow", "Image Cursor"]
+        },
+        {
+          "name": "Personal portfolio",
+          "href": "/index-personal-portfolio",
+          "image": { "src": "/img/demo/screens/07.webp", "alt": "Azurio Template Preview Image", "width": 900, "height": 563 },
+          "cursorText": "View Demo",
+          "tags": ["Perspective", "Resume", "Phisics"]
+        },
+        {
+          "name": "Digital agency",
+          "href": "/index-digital-agency",
+          "image": { "src": "/img/demo/screens/08.webp", "alt": "Azurio Template Preview Image", "width": 900, "height": 563 },
+          "cursorText": "View Demo",
+          "tags": ["3D Images", "Fullscreen Carousel", "Cursor Trail"]
+        },
+        {
+          "name": "Web studio",
+          "href": "/index-web-studio",
+          "image": { "src": "/img/demo/screens/09.webp", "alt": "Azurio Template Preview Image", "width": 900, "height": 563 },
+          "cursorText": "View Demo",
+          "tags": ["Horizontal Showcase", "Stack Cards", "Cursor Images"]
+        },
+        {
+          "name": "Digital designer",
+          "href": "/index-digital-designer",
+          "image": { "src": "/img/demo/screens/10.webp", "alt": "Azurio Template Preview Image", "width": 900, "height": 563 },
+          "cursorText": "View Demo",
+          "tags": ["Inertia images", "Fullscreen showcase", "Images reveal"]
+        }
+      ],
+      "marquee": ["Freelancer/", "Designer/", "Developer/", "DigitalAgency/", "CreativeStudio/"]
+    },
+    "contentPagesStack": {
+      "cards": [
+        {
+          "subtitle": "01 / Content pages",
+          "title": "Blog pages",
+          "href": "/blog-creative",
+          "cursorText": "See More",
+          "tags": ["Creative", "Full screen", "Posts preview", "Cursor images", "Ads", "Archive", "Grid", "Posts list"],
+          "description": "A blog that looks good, reads better, and brings your stories to life beautifully.",
+          "image": { "src": "/img/demo/01_pages-img.webp", "alt": "Azurio Template Sample Image", "width": 1400, "height": 1236 }
+        },
+        {
+          "subtitle": "02 / Content pages",
+          "title": "Portfolio",
+          "href": "/works-default",
+          "cursorText": "See More",
+          "tags": ["Stack cards", "zoom video", "sticky grid", "hover slideshow", "Horizontal showcase", "clip-path gallery", "Cursor image"],
+          "description": "Bring your work to life with stunning layouts and brings your stories to life beautifully.",
+          "image": { "src": "/img/demo/02_pages-img.webp", "alt": "Azurio Template Sample Image", "width": 1400, "height": 1183 }
+        }
+      ]
+    },
+    "responsivePromo": {
+      "manifest": "Fully responsive and pixel-perfect Rayo looks great on any device. Your site stays stunning and functional everywhere.",
+      "devices": [
+        { "caption": "Phone", "icon": "ph-thin ph-device-mobile-camera" },
+        { "caption": "Tablet", "icon": "ph-thin ph-device-tablet-camera" },
+        { "caption": "Laptop", "icon": "ph-thin ph-laptop" },
+        { "caption": "Desktop", "icon": "ph-thin ph-desktop" }
+      ],
+      "image": { "src": "/img/demo/01_resp-img.webp", "alt": "Rayo Image", "width": 1200, "height": 767 },
+      "marquee": ["Inner/", "Pages/", "Inner/", "Pages/", "Inner/", "Pages/"]
+    },
+    "innerPagesSlider": {
+      "prevLabel": "Prev",
+      "nextLabel": "Next",
+      "slides": [
+        { "id": "services", "href": "/services", "label": "Services", "image": { "src": "/img/demo/inner/03_services.webp", "alt": "Azurio Template Image - Services Page Link", "width": 1000, "height": 1413 } },
+        { "id": "pricing", "href": "/pricing", "label": "Pricing Plans", "image": { "src": "/img/demo/inner/05_pricing.webp", "alt": "Azurio Template Image - Pricing Page Link", "width": 1000, "height": 1413 } },
+        { "id": "team", "href": "/team", "label": "Our Team", "image": { "src": "/img/demo/inner/04_team.webp", "alt": "Azurio Template Image - Team Page Link", "width": 1000, "height": 1413 } },
+        { "id": "about-me", "href": "/about-me", "label": "About Me", "image": { "src": "/img/demo/inner/01_about-me.webp", "alt": "Azurio Template Image - About Me Page Link", "width": 1000, "height": 1413 } },
+        { "id": "about-us", "href": "/about-us", "label": "About Us", "image": { "src": "/img/demo/inner/02_about-us.webp", "alt": "Azurio Template Image - About Us Page Link", "width": 1000, "height": 1413 } },
+        { "id": "404", "href": "/404", "label": "404 Error", "image": { "src": "/img/demo/inner/08_404.webp", "alt": "Azurio Template Image - 404 Error Page Link", "width": 1000, "height": 563 } },
+        { "id": "faq", "href": "/faq", "label": "FAQ Page", "image": { "src": "/img/demo/inner/06_faq.webp", "alt": "Azurio Template Image - FAQ Page Link", "width": 1000, "height": 1413 } },
+        { "id": "contact", "href": "/contact", "label": "Contact", "image": { "src": "/img/demo/inner/07_contact.webp", "alt": "Azurio Template Image - Contact Page Link", "width": 1000, "height": 1413 } }
+      ]
+    },
+    "components": {
+      "title": "Functional components",
+      "decorativeImages": [
+        { "src": "/img/demo/01_comp-img.webp", "alt": "Azurio Template Decorative Image", "width": 600, "height": 251 },
+        { "src": "/img/demo/02_comp-img.webp", "alt": "Azurio Template Decorative Image", "width": 485, "height": 203 }
+      ],
+      "tags": [
+        "Cards Stack", "Hover Slideshow", "Marquee", "Phisics", "Split Text", "Image Cursor",
+        "Cursor Trail", "Video Preview", "Services Stack", "Zoom Video", "Bento Grid", "Perspective"
+      ],
+      "marqueeTop": [
+        { "src": "/img/demo/components/cmp-01.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 },
+        { "src": "/img/demo/components/cmp-02.webp", "alt": "Azurio Template Image Example", "width": 600, "height": 375 },
+        { "src": "/img/demo/components/cmp-03.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 },
+        { "src": "/img/demo/components/cmp-04.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 },
+        { "src": "/img/demo/components/cmp-05.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 },
+        { "src": "/img/demo/components/cmp-06.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 },
+        { "src": "/img/demo/components/cmp-07.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 },
+        { "src": "/img/demo/components/cmp-08.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 }
+      ],
+      "marqueeBottom": [
+        { "src": "/img/demo/components/cmp-09.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 },
+        { "src": "/img/demo/components/cmp-10.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 },
+        { "src": "/img/demo/components/cmp-11.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 },
+        { "src": "/img/demo/components/cmp-12.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 },
+        { "src": "/img/demo/components/cmp-13.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 },
+        { "src": "/img/demo/components/cmp-14.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 },
+        { "src": "/img/demo/components/cmp-15.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 },
+        { "src": "/img/demo/components/cmp-16.webp", "alt": "Azurio Template Image Example", "width": 640, "height": 400 }
+      ]
+    },
+    "featuresCards": {
+      "sectionTitle": {
+        "title": "Top-notch features, build for you",
+        "titleHref": "/index-branding-studio",
+        "titleCursorText": "See more",
+        "caption": "Azurio packed with smooth animations, modern design tools and clean code. It's a flexible, future-proof template that's easy to customize and a joy to use."
+      },
+      "cards": [
+        {
+          "name": "Day / night mode",
+          "tags": ["Theme Choice", "Interactive", "Experience"],
+          "description": "Switch effortlessly between light and dark modes for a user-friendly experience.",
+          "image": { "src": "/img/demo/01_fea-img.webp", "alt": "Azurio Template Sample Image", "width": 1200, "height": 1292 }
+        },
+        {
+          "name": "Dynamic & stylish design",
+          "tags": ["Design", "Layouts", "Visuals", "Components", "Showcase"],
+          "description": "Modern, eye-catching layouts crafted to make your brand stand out and keep visitors engaged.",
+          "image": { "src": "/img/demo/02_fea-img.webp", "alt": "Azurio Template Sample Image", "width": 1320, "height": 800 }
+        },
+        {
+          "name": "Code excellence",
+          "tags": ["Clean", "Reliable", "Validated"],
+          "description": "Built with clean, well-structured code that's fast, secure, and easy to maintain.",
+          "image": { "src": "/img/demo/03_fea-img.webp", "alt": "Azurio Template Sample Image", "width": 1200, "height": 974 }
+        },
+        {
+          "name": "GSAP-powered animations",
+          "tags": ["Motion", "Smooth", "Interactive"],
+          "description": "Adding unique movement, scroll magic, and creative depth to your pages.",
+          "image": { "src": "/img/demo/04_fea-img.webp", "alt": "Azurio Template Sample Image", "width": 800, "height": 927 }
+        }
+      ]
+    },
+    "demoCta": {
+      "sectionId": "purchase",
+      "caption": "Show your creativity and get noticed today!",
+      "captionHref": "https://themeforest.net/item/azurio-digital-agency-personal-portfolio-nextjs-template/63087539?s_rank=1",
+      "captionCursorText": "Buy Now",
+      "buttonLabel": "Buy Now",
+      "buttonHref": "https://themeforest.net/item/azurio-digital-agency-personal-portfolio-nextjs-template/63087539?s_rank=1"
+    }
+  }
+}

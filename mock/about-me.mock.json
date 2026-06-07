@@ -1,0 +1,235 @@
+{
+  "metadata": {
+    "title": "About Me | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "innerHeadline": {
+      "breadcrumbs": [
+        { "label": "Home", "href": "/index-personal-portfolio" },
+        { "label": "About Me", "current": true }
+      ],
+      "typedTitles": ["UI designer", "3D Artist", "Illustrator"],
+      "subtitle": {
+        "text": "Hey! I am Alex Walker. I'm passionate about crafting designs that tell stories, spark emotions and make an impact.",
+        "leadEmoji": "👋",
+        "cursorText": "Download CV",
+        "href": "#0"
+      },
+      "tags": [
+        "Websites",
+        "UI/UX Design",
+        "Development",
+        "Promotions",
+        "Art direction",
+        "Marketing"
+      ]
+    },
+    "doubleMarqueeDivider": {
+      "imagesLeft": [
+        { "src": "/img/cta/mar_01.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 1200 },
+        { "src": "/img/cta/mar_02.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 685 },
+        { "src": "/img/cta/mar_03.webp", "alt": "Azurio Template Image Example", "width": 700, "height": 700 },
+        { "src": "/img/cta/mar_04.webp", "alt": "Azurio Template Image Example", "width": 737, "height": 1200 },
+        { "src": "/img/cta/mar_05.webp", "alt": "Azurio Template Image Example", "width": 800, "height": 1200 },
+        { "src": "/img/cta/mar_06.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 1200 },
+        { "src": "/img/cta/mar_07.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 900 },
+        { "src": "/img/cta/mar_08.webp", "alt": "Azurio Template Image Example", "width": 737, "height": 1200 },
+        { "src": "/img/cta/mar_09.webp", "alt": "Azurio Template Image Example", "width": 800, "height": 1200 },
+        { "src": "/img/cta/mar_10.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 873 },
+        { "src": "/img/cta/mar_11.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 1200 },
+        { "src": "/img/cta/mar_12.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 685 },
+        { "src": "/img/cta/mar_13.webp", "alt": "Azurio Template Image Example", "width": 700, "height": 700 },
+        { "src": "/img/cta/mar_14.webp", "alt": "Azurio Template Image Example", "width": 737, "height": 1200 },
+        { "src": "/img/cta/mar_15.webp", "alt": "Azurio Template Image Example", "width": 800, "height": 1200 }
+      ],
+      "imagesRight": [
+        { "src": "/img/cta/mar_15.webp", "alt": "Azurio Template Image Example", "width": 800, "height": 1200 },
+        { "src": "/img/cta/mar_14.webp", "alt": "Azurio Template Image Example", "width": 737, "height": 1200 },
+        { "src": "/img/cta/mar_13.webp", "alt": "Azurio Template Image Example", "width": 700, "height": 700 },
+        { "src": "/img/cta/mar_12.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 685 },
+        { "src": "/img/cta/mar_11.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 1200 },
+        { "src": "/img/cta/mar_10.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 873 },
+        { "src": "/img/cta/mar_09.webp", "alt": "Azurio Template Image Example", "width": 800, "height": 1200 },
+        { "src": "/img/cta/mar_08.webp", "alt": "Azurio Template Image Example", "width": 737, "height": 1200 },
+        { "src": "/img/cta/mar_07.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 900 },
+        { "src": "/img/cta/mar_06.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 1200 },
+        { "src": "/img/cta/mar_05.webp", "alt": "Azurio Template Image Example", "width": 800, "height": 1200 },
+        { "src": "/img/cta/mar_04.webp", "alt": "Azurio Template Image Example", "width": 737, "height": 1200 },
+        { "src": "/img/cta/mar_03.webp", "alt": "Azurio Template Image Example", "width": 700, "height": 700 },
+        { "src": "/img/cta/mar_02.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 685 },
+        { "src": "/img/cta/mar_01.webp", "alt": "Azurio Template Image Example", "width": 1200, "height": 1200 }
+      ]
+    },
+    "statisticsLines": {
+      "number": "/01",
+      "manifest": {
+        "lead": "Web design is evolving rapidly, and I strive to stay ahead.",
+        "span": "Emerging tools and technologies enable me to create visually stunning and seamlessly functional websites.",
+        "cursorText": "Download CV",
+        "href": "#0"
+      },
+      "stats": [
+        { "value": "40+", "caption": "Happy clients who trust my work" },
+        { "value": "86%", "caption": "Clients come back for a new projects" },
+        { "value": "3+", "caption": "Years of professional experience" },
+        { "value": "50+", "caption": "Successfully completed projects" }
+      ]
+    },
+    "parallaxDividerImage": {
+      "variant": "divider-image-11"
+    },
+    "resume": {
+      "number": "/02",
+      "title": "My digital journey",
+      "description": {
+        "lead": "Web design is evolving rapidly, and I strive to stay ahead.",
+        "span": "Emerging tools and technologies enable me to create visually stunning and seamlessly functional websites."
+      },
+      "experience": {
+        "label": "[01] Experience",
+        "items": [
+          {
+            "title": "UI/UX designer",
+            "image": { "src": "/img/illustrations/resume01.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+            "linkLabel": "Moon Light",
+            "linkSuffix": "Agency",
+            "linkHref": "#0",
+            "date": "2024 - now"
+          },
+          {
+            "title": "Branding designer",
+            "image": { "src": "/img/illustrations/resume02.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+            "linkLabel": "Moon Light",
+            "linkSuffix": "Agency",
+            "linkHref": "#0",
+            "date": "2024 - now"
+          },
+          {
+            "title": "Creative director",
+            "image": { "src": "/img/illustrations/resume03.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+            "linkLabel": "Koob Studio",
+            "linkSuffix": "",
+            "linkHref": "#0",
+            "date": "2022 - 2024"
+          },
+          {
+            "title": "Graphic designer",
+            "image": { "src": "/img/illustrations/resume04.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+            "linkLabel": "a1 creatives",
+            "linkSuffix": "Agency",
+            "linkHref": "#0",
+            "date": "2019 - 2022"
+          },
+          {
+            "title": "Illustrator",
+            "image": { "src": "/img/illustrations/resume05.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+            "linkLabel": "Creative mind",
+            "linkSuffix": "Agency",
+            "linkHref": "#0",
+            "date": "2017 - 2019"
+          }
+        ]
+      },
+      "education": {
+        "label": "[02] Education",
+        "items": [
+          {
+            "title": "UI/UX Designer",
+            "image": { "src": "/img/illustrations/resume08.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+            "linkLabel": "Coursera",
+            "linkHref": "#0",
+            "date": "2022 - 2024"
+          },
+          {
+            "title": "Graphic design",
+            "image": { "src": "/img/illustrations/resume07.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+            "linkLabel": "California Institute of Arts",
+            "linkHref": "#0",
+            "date": "2019 - 2021"
+          },
+          {
+            "title": "Drawing concentration",
+            "image": { "src": "/img/illustrations/resume06.webp", "alt": "Azurio Image", "width": 1000, "height": 455 },
+            "linkLabel": "New York Academy of Art",
+            "linkHref": "#0",
+            "date": "2015 - 2016"
+          }
+        ]
+      },
+      "toolbox": {
+        "label": "[03] Everyday's toolbox",
+        "columns": [
+          [
+            { "name": "Figma", "icon": "/img/tech/icon-figma.svg" },
+            { "name": "Adobe Photoshop", "icon": "/img/tech/icon-photoshop.svg" },
+            { "name": "Adobe Illustrator", "icon": "/img/tech/icon-illustrator.svg" },
+            { "name": "Sketch", "icon": "/img/tech/icon-sketch.svg" }
+          ],
+          [
+            { "name": "Blender", "icon": "/img/tech/icon-blender.svg" },
+            { "name": "Midjourney", "icon": "/img/tech/icon-midjourney.svg" },
+            { "name": "Unicorn.studio", "icon": "/img/tech/icon-unicorn.svg" },
+            { "name": "Notion", "icon": "/img/tech/icon-notion.svg" }
+          ]
+        ]
+      }
+    },
+    "parallaxDividerImage2": {
+      "variant": "divider-image-10"
+    },
+    "testimonialsSlider": {
+      "number": "/03",
+      "title": "Clients say",
+      "slides": [
+        {
+          "id": "ashley-cherry",
+          "descriptionLead": "Alex took the time to understand our business needs",
+          "descriptionSpan": "and translated them into a beautifully designed, user-friendly website.",
+          "photoSrc": "/img/avatars/300x300_ava-02.webp",
+          "photoAlt": "Azurio Template Example Image",
+          "name": "Ashley Cherry",
+          "rolePrefix": "SEO in",
+          "companyName": "Eye Candy"
+        },
+        {
+          "id": "lea-tomato",
+          "descriptionLead": "Alex nailed it!",
+          "descriptionSpan": "He understood our vision and delivered a sleek, intuitive site that our clients love.",
+          "photoSrc": "/img/avatars/300x300_ava-05.webp",
+          "photoAlt": "Azurio Template Example Image",
+          "name": "Lea Tomato",
+          "rolePrefix": "Senior designer in",
+          "companyName": "The Way"
+        },
+        {
+          "id": "patrick-pineapple",
+          "descriptionLead": "Alex's creativity and technical expertise exceeded our expectations.",
+          "descriptionSpan": "We've received so much positive feedback from our customers already.",
+          "photoSrc": "/img/avatars/300x300_ava-04.webp",
+          "photoAlt": "Azurio Template Example Image",
+          "name": "Patrick Pineapple",
+          "rolePrefix": "SEO in",
+          "companyName": "Instant Design"
+        },
+        {
+          "id": "john-lemon",
+          "descriptionLead": "Working with Alex was an absolute pleasure!",
+          "descriptionSpan": "He took the time to understand our business needs and translated them into a beautifully designed website.",
+          "photoSrc": "/img/avatars/300x300_ava-01.webp",
+          "photoAlt": "Azurio Template Example Image",
+          "name": "John Lemon",
+          "rolePrefix": "Brand Manager in",
+          "companyName": "Instant Design"
+        }
+      ]
+    },
+    "ctaWithMarquee": {
+      "buttonCaption": "Write a line",
+      "buttonHref": "/contact",
+      "caption": "Let's talk about your project",
+      "captionHref": "/contact",
+      "captionCursorText": "Contact Me"
+    }
+  }
+}

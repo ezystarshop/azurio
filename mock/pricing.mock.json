@@ -1,0 +1,195 @@
+{
+  "metadata": {
+    "title": "Pricing | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "innerHeadline": {
+      "breadcrumbs": [
+        { "label": "Home", "href": "/" },
+        { "label": "Pricing", "current": true }
+      ],
+      "title": "Pricing plans",
+      "titleSuperscript": "(3)",
+      "subtitle": "Creative solutions made simple",
+      "tags": [
+        "Websites",
+        "UI/UX Design",
+        "Development",
+        "Promotions",
+        "Art direction",
+        "Marketing"
+      ]
+    },
+    "pricingCards": {
+      "plans": [
+        {
+          "tag": "🦄 Special Offer",
+          "tagStyle": "accent",
+          "title": "Custom Website",
+          "description": "Inspiring ideas, creative insights, and the latest in design and tech. Fueling innovation for your digital journey.",
+          "price": { "currency": "$", "amount": "7000", "period": "/once" },
+          "timeline": "Timeline: from 2 weeks to 1 month",
+          "cta": { "label": "Start Project", "href": "/contact" },
+          "includesCaption": "What is included:",
+          "features": [
+            "Custom design and development",
+            "Responsive layout",
+            "SEO optimization",
+            "CMS integration",
+            "Basic training"
+          ],
+          "footerLink": { "label": "Need more info? Let us talk.", "href": "/contact" }
+        },
+        {
+          "tag": "🔥 Best choice",
+          "tagStyle": "muted",
+          "title": "Brand Support",
+          "description": "Ongoing creative services to maintain, enhance, and grow your brand visual identity.",
+          "price": { "currency": "$", "amount": "399", "period": "/month" },
+          "timeline": "Timeline: monthly subscription",
+          "cta": { "label": "Start Project", "href": "/contact" },
+          "includesCaption": "What is included:",
+          "features": [
+            "Digital and print design",
+            "Website updates & management",
+            "Social media branding",
+            "Brand strategy & consulting",
+            "Priority creative support"
+          ],
+          "footerLink": { "label": "Need more info? Let us talk.", "href": "/contact" }
+        },
+        {
+          "title": "Customize your package and get exactly what fits your vision.",
+          "cta": { "label": "Start Project", "href": "/contact" },
+          "includesCaption": "What is included:",
+          "features": [
+            "Pick the services you need",
+            "Scalable projects",
+            "Flexible adjustments",
+            "Project management",
+            "Ongoing support"
+          ],
+          "footerLink": { "label": "Need more info? Let us talk.", "href": "/contact" }
+        }
+      ]
+    },
+    "partners": {
+      "title": "Clients",
+      "clients": [
+        {
+          "name": "Dribbble",
+          "logo": "/img/brands/dribbble.svg",
+          "logoAlt": "Azurio Template Image Example",
+          "description": "Aliquam suscipit eros sed turpis tristique sagittis. Integer iaculis risus urna."
+        },
+        {
+          "name": "Logitech",
+          "logo": "/img/brands/logitech.svg",
+          "logoAlt": "Azurio Template Image Example",
+          "description": "Aliquam suscipit eros sed turpis tristique sagittis. Integer iaculis risus urna."
+        },
+        {
+          "name": "Envato",
+          "logo": "/img/brands/envato.svg",
+          "logoAlt": "Azurio Template Image Example",
+          "description": "Aliquam suscipit eros sed turpis tristique sagittis. Integer iaculis risus urna."
+        },
+        {
+          "name": "CrewAI",
+          "logo": "/img/brands/crewai.svg",
+          "logoAlt": "Azurio Template Image Example",
+          "description": "Aliquam suscipit eros sed turpis tristique sagittis. Integer iaculis risus urna."
+        },
+        {
+          "name": "Deepseek",
+          "logo": "/img/brands/deepseek.svg",
+          "logoAlt": "Azurio Template Image Example",
+          "description": "Aliquam suscipit eros sed turpis tristique sagittis. Integer iaculis risus urna."
+        },
+        {
+          "name": "Mozilla",
+          "logo": "/img/brands/mozilla.svg",
+          "logoAlt": "Azurio Template Image Example",
+          "description": "Aliquam suscipit eros sed turpis tristique sagittis. Integer iaculis risus urna."
+        },
+        {
+          "name": "Udemy",
+          "logo": "/img/brands/udemy.svg",
+          "logoAlt": "Azurio Template Image Example",
+          "description": "Aliquam suscipit eros sed turpis tristique sagittis. Integer iaculis risus urna."
+        },
+        {
+          "name": "Angular",
+          "logo": "/img/brands/angular.svg",
+          "logoAlt": "Azurio Template Image Example",
+          "description": "Aliquam suscipit eros sed turpis tristique sagittis. Integer iaculis risus urna."
+        },
+        {
+          "name": "Ghost Gaming",
+          "logo": "/img/brands/ghostgaming.svg",
+          "logoAlt": "Azurio Template Image Example",
+          "description": "Aliquam suscipit eros sed turpis tristique sagittis. Integer iaculis risus urna."
+        }
+      ]
+    },
+    "parallaxDividerVideo": {
+      "poster": "video/1280x720_video-05.webp",
+      "sources": [
+        { "type": "video/mp4", "src": "video/1280x720_video-05.mp4" },
+        { "type": "video/webm", "src": "video/1280x720_video-05.webm" }
+      ]
+    },
+    "blogPreview": {
+      "title": "Our featured insights",
+      "caption": "Inspiring ideas, creative insights, and the latest in design and tech. Fueling innovation for your digital journey.",
+      "overviewLink": { "label": "News Overview", "href": "/blog-creative" },
+      "posts": [
+        {
+          "date": "02 February, 2026",
+          "title": "Frontend innovations and user journeys",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-01.webp", "alt": "Blog Preview Image", "width": 1170, "height": 800 },
+          "tags": ["UI/UX", "Development", "Insights"]
+        },
+        {
+          "date": "28 January, 2026",
+          "title": "Branding in creating digital experiences",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-02.webp", "alt": "Blog Preview Image", "width": 1200, "height": 1200 },
+          "tags": ["Concept", "Editorial", "Event"]
+        },
+        {
+          "date": "15 January, 2026",
+          "title": "Designing for the future of interactive digital spaces",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-03.webp", "alt": "Blog Preview Image", "width": 1423, "height": 800 },
+          "tags": ["Midjourney", "News", "Editorial"]
+        }
+      ]
+    },
+    "ctaWithMarquee": {
+      "buttonLabel": "Write a line",
+      "buttonHref": "/contact",
+      "heading": "Let's talk about your project",
+      "headingHref": "/contact",
+      "marqueeItems": [
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "alt": "", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "alt": "", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "alt": "", "width": 800, "height": 1200 } },
+        { "tag": "Digital Art", "image": { "src": "/img/cta/mar_06.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "Packaging", "image": { "src": "/img/cta/mar_07.webp", "alt": "", "width": 1200, "height": 900 } },
+        { "tag": "Motion", "image": { "src": "/img/cta/mar_08.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_09.webp", "alt": "", "width": 800, "height": 1200 } },
+        { "tag": "Video Production", "image": { "src": "/img/cta/mar_10.webp", "alt": "", "width": 1200, "height": 873 } },
+        { "tag": "Photography", "image": { "src": "/img/cta/mar_01.webp", "alt": "", "width": 1200, "height": 1200 } },
+        { "tag": "3D Models", "image": { "src": "/img/cta/mar_02.webp", "alt": "", "width": 1200, "height": 685 } },
+        { "tag": "Development", "image": { "src": "/img/cta/mar_03.webp", "alt": "", "width": 700, "height": 700 } },
+        { "tag": "Illustrations", "image": { "src": "/img/cta/mar_04.webp", "alt": "", "width": 737, "height": 1200 } },
+        { "tag": "Fashion", "image": { "src": "/img/cta/mar_05.webp", "alt": "", "width": 800, "height": 1200 } }
+      ]
+    }
+  }
+}

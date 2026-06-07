@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "title": "Blog Creative | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "innerHeadlineArticle": {
+      "breadcrumbs": [
+        { "label": "Home", "href": "/" },
+        { "label": "Insights", "current": true }
+      ],
+      "thumbnail": {
+        "src": "/img/blog/1920x1200_pf-01.webp",
+        "alt": "Featured Post Thumb",
+        "width": 1920,
+        "height": 1200
+      },
+      "featuredLabel": "Featured",
+      "featuredHref": "/blog-article",
+      "title": "My journey into the future of art",
+      "excerpt": "Discover how artificial intelligence is transforming artistic processes, pushing boundaries, and inspiring new possibilities in digital design.",
+      "date": "January 27, 2026",
+      "readTime": "5min read",
+      "categories": ["Midjourney", "Motion", "Editorial"],
+      "scrollLabel": "Scroll to explore",
+      "scrollTarget": "posts"
+    },
+    "blogGrid": {
+      "posts": [
+        {
+          "date": "02 February, 2026",
+          "title": "Frontend innovations and user journeys",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/pr-01.webp", "alt": "Blog Preview Image", "width": 1170, "height": 800 },
+          "tags": ["UI/UX", "Development", "Insights"]
+        },
+        {
+          "date": "28 January, 2026",
+          "title": "Branding in creating digital experiences",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/pr-02.webp", "alt": "Blog Preview Image", "width": 1200, "height": 1200 },
+          "tags": ["Concept", "Editorial", "Event"]
+        },
+        {
+          "date": "15 January, 2026",
+          "title": "Designing for the future of interactive digital spaces",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/pr-03.webp", "alt": "Blog Preview Image", "width": 1423, "height": 800 },
+          "tags": ["Midjourney", "News", "Editorial"]
+        },
+        {
+          "date": "03 January, 2026",
+          "title": "Frontend innovations and user journeys",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/pr-04.webp", "alt": "Blog Preview Image", "width": 896, "height": 1152 },
+          "tags": ["UI/UX", "Development", "Insights"]
+        },
+        {
+          "date": "21 December, 2025",
+          "title": "Branding in creating digital experiences",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/pr-05.webp", "alt": "Blog Preview Image", "width": 1280, "height": 853 },
+          "tags": ["Concept", "Editorial", "Event"]
+        },
+        {
+          "date": "15 December, 2025",
+          "title": "Designing for the future of interactive digital spaces",
+          "href": "/blog-article",
+          "image": { "src": "/img/blog/pr-06.webp", "alt": "Blog Preview Image", "width": 853, "height": 1280 },
+          "tags": ["Midjourney", "News", "Editorial"]
+        }
+      ],
+      "pagination": {
+        "prevLabel": "Prev",
+        "nextLabel": "Next",
+        "pages": [
+          { "label": "01", "active": false },
+          { "label": "02", "active": true },
+          { "label": "03", "active": false }
+        ]
+      }
+    },
+    "cta": {
+      "video": {
+        "poster": "video/1920x660_cta.webp",
+        "sources": [
+          { "type": "video/mp4", "src": "video/1920x660_cta.mp4" },
+          { "type": "video/webm", "src": "video/1920x660_cta.webm" },
+          { "type": "video/ogv", "src": "video/1920x660_cta.ogv" }
+        ]
+      },
+      "ctaLabel": "Write a line",
+      "ctaHref": "/contact",
+      "heading": "Let's talk about your project",
+      "headingHref": "/contact"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "title": "404 | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "notFound": {
+      "marqueeText": "Nothing here/",
+      "errorNumber": "404",
+      "images": [
+        {
+          "src": "/img/illustrations/404_03.webp",
+          "alt": "Azurio Template Sample Image",
+          "width": 600,
+          "height": 251
+        },
+        {
+          "src": "/img/illustrations/404_01.webp",
+          "alt": "Azurio Template Sample Image",
+          "width": 400,
+          "height": 480
+        },
+        {
+          "src": "/img/illustrations/404_02.webp",
+          "alt": "Azurio Template Sample Image",
+          "width": 485,
+          "height": 400
+        },
+        {
+          "src": "/img/illustrations/404_04.webp",
+          "alt": "Azurio Template Sample Image",
+          "width": 485,
+          "height": 203
+        }
+      ],
+      "caption": {
+        "lead": "This page doesn't exist.",
+        "span": "Sorry."
+      },
+      "homeButton": {
+        "label": "Go Home",
+        "href": "/"
+      },
+      "dataLine": [
+        {
+          "prefix": "Copyright",
+          "link": { "label": "Azurio", "href": "#0" },
+          "suffix": ". All rights reserved"
+        },
+        {
+          "prefix": "React Nextjs Template crafted with",
+          "link": { "label": "IB Themes", "href": "https://themeforest.net/user/ib-themes" },
+          "joiner": "by"
+        },
+        {
+          "text": "©<current-year>"
+        }
+      ]
+    }
+  }
+}

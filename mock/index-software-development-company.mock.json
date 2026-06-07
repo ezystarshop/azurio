@@ -1,0 +1,369 @@
+{
+  "metadata": {
+    "title": "Index Software Development Company | Azurio - Digital Agency & Portfolio NextJs Template",
+    "description": "Azurio - Digital Agency & Portfolio NextJs Template"
+  },
+  "sections": {
+    "hero": {
+      "headline": {
+        "text": "Innovative software development company",
+        "href": "/contact",
+        "cursorText": "Let's Chat"
+      },
+      "video": {
+        "poster": "video/1280x720_hero-03.webp",
+        "sources": [
+          { "type": "video/mp4", "src": "video/1280x720_hero-03.mp4" },
+          { "type": "video/webm", "src": "video/1280x720_hero-03.webm" }
+        ]
+      },
+      "controlLeft": {
+        "caption": "Studio",
+        "href": "/about-us"
+      },
+      "controlRight": {
+        "caption": "Works",
+        "href": "/works-default"
+      },
+      "socials": [
+        { "label": "Dribbble", "href": "https://dribbble.com/" },
+        { "label": "Behance", "href": "https://www.behance.net/" },
+        { "label": "Github", "href": "https://github.com/" },
+        { "label": "Codepen", "href": "https://codepen.io/" },
+        { "label": "Figma Community", "href": "https://www.figma.com/community" }
+      ],
+      "scrollButton": {
+        "caption": "Scroll to explore",
+        "targetId": "about"
+      }
+    },
+    "statisticsLines": {
+      "sectionTitle": {
+        "number": "A/01"
+      },
+      "manifest": {
+        "href": "/about-us",
+        "cursorText": "About us",
+        "lead": "From pixel-perfect designs to flawless code,",
+        "body": "every aspect of our projects is crafted with care to ensure the highest standards of quality."
+      },
+      "stats": [
+        { "id": "stats-counter-1", "value": "50+", "caption": "Happy clients who trust our work" },
+        { "id": "stats-counter-2", "value": "86%", "caption": "Clients come back for a new projects" },
+        { "id": "stats-counter-3", "value": "5+", "caption": "Years of professional experience" },
+        { "id": "stats-counter-4", "value": "70+", "caption": "Successfully completed projects" }
+      ]
+    },
+    "nicheCards": {
+      "cards": [
+        {
+          "name": "Fintech",
+          "tags": ["Frontend", "Interactions", "Backend"],
+          "descriptionLead": "Innovative financial solutions, from digital banking to",
+          "descriptionHighlight": "payment processing and investment platforms.",
+          "image": { "src": "/img/illustrations/niche01.webp", "alt": "Azurio Template Sample Image" }
+        },
+        {
+          "name": "AI-powered solutions",
+          "tags": ["UI/UX", "Web Design", "Packaging", "Motion", "3D Models"],
+          "descriptionLead": "Intelligent automation, predictive analytics,",
+          "descriptionHighlight": "and machine learning-driven applications.",
+          "image": { "src": "/img/illustrations/niche02.webp", "alt": "Azurio Template Sample Image" }
+        },
+        {
+          "name": "Cybersecurity",
+          "tags": ["Brand Strategy", "Logo Design", "Guidelines"],
+          "descriptionLead": "Advanced threat detection, encryption solutions,",
+          "descriptionHighlight": "and secure data protection.",
+          "image": { "src": "/img/illustrations/niche03.webp", "alt": "Azurio Template Sample Image" }
+        },
+        {
+          "name": "Game Industry",
+          "tags": ["E-commerce", "Maintenance", "Support"],
+          "descriptionLead": "Immersive experiences, multiplayer platforms,",
+          "descriptionHighlight": "and game engine development.",
+          "image": { "src": "/img/illustrations/niche04.webp", "alt": "Azurio Template Sample Image" }
+        }
+      ]
+    },
+    "ourCapabilities": {
+      "sectionTitle": {
+        "number": "C/02",
+        "title": "Our capabilities",
+        "href": "/services",
+        "cursorText": "All Services"
+      },
+      "capabilities": [
+        {
+          "number": "[01]",
+          "name": "Software development",
+          "imageSrc": "/img/services/1200x980_cpb01.webp",
+          "descriptionLead": "Transforming concepts into seamless and",
+          "descriptionHighlight": "future-ready digital products.",
+          "tagsLeft": ["Technology", "Architecture"],
+          "tagsRight": ["Collaboration", "Performance"]
+        },
+        {
+          "number": "[02]",
+          "name": "Web app development",
+          "imageSrc": "/img/services/1200x980_cpb02.webp",
+          "descriptionLead": "Elegant, high-speed web experiences that",
+          "descriptionHighlight": "feel effortless and refined.",
+          "tagsLeft": ["Frontend", "Backend", "Interactions"],
+          "tagsRight": ["Usability", "Motion"]
+        },
+        {
+          "number": "[03]",
+          "name": "Mobile app development",
+          "imageSrc": "/img/services/1200x980_cpb03.webp",
+          "descriptionLead": "Designing fluid mobile experiences that",
+          "descriptionHighlight": "inspire creativity.",
+          "tagsLeft": ["Interface", "Gesture"],
+          "tagsRight": ["Animation", "Product design"]
+        },
+        {
+          "number": "[04]",
+          "name": "UI/UX design",
+          "imageSrc": "/img/services/1200x980_cpb04.webp",
+          "descriptionLead": "Blending clarity and emotion into",
+          "descriptionHighlight": "experiences that feel beautifully simple.",
+          "tagsLeft": ["Prototype", "Layout", "Typography"],
+          "tagsRight": ["Interaction", "User flow"]
+        },
+        {
+          "number": "[05]",
+          "name": "Software testing",
+          "imageSrc": "/img/services/1200x980_cpb05.webp",
+          "descriptionLead": "Perfecting every detail to ensure precision, stability,",
+          "descriptionHighlight": "and confidence in every click.",
+          "tagsLeft": ["Quality", "Automation"],
+          "tagsRight": ["Reliability", "Refinement"]
+        },
+        {
+          "number": "[06]",
+          "name": "Generative AI development",
+          "imageSrc": "/img/services/1200x980_cpb06.webp",
+          "descriptionLead": "Merging creativity and intelligence to build",
+          "descriptionHighlight": "systems that imagine and evolve.",
+          "tagsLeft": ["Machine learning", "Innovation", "Neural networks"],
+          "tagsRight": ["Automation", "Future tech"]
+        },
+        {
+          "number": "[07]",
+          "name": "Data engineering",
+          "imageSrc": "/img/services/1200x980_cpb07.webp",
+          "descriptionLead": "Raw information to clear, powerful insights that",
+          "descriptionHighlight": "drive smart decisions.",
+          "tagsLeft": ["Analytics", "Pipelines", "Cloud"],
+          "tagsRight": ["Visualization", "Structure"]
+        }
+      ]
+    },
+    "parallaxDividerImage": {
+      "image": "/img/illustrations/1920x1080_divider-04.webp"
+    },
+    "projectsGrid": {
+      "sectionTitle": {
+        "number": "W/03",
+        "title": "Featured case studies",
+        "href": "/works-default",
+        "cursorText": "More Works"
+      },
+      "projects": [
+        {
+          "name": "Illustrations set",
+          "href": "/project-details",
+          "cursorText": "View Work",
+          "tags": ["Design", "Illustrations", "Packaging", "Marketing"],
+          "images": [
+            { "src": "/img/works/showcase-grid-x3/pr01-01.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr01-05.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr01-04.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr01-03.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr01-02.webp", "alt": "Project Preview Image" }
+          ]
+        },
+        {
+          "name": "Interactive concept",
+          "href": "/project-details",
+          "cursorText": "View Work",
+          "tags": ["UI/UX", "Development", "Brand"],
+          "images": [
+            { "src": "/img/works/showcase-grid-x3/pr02-01.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr02-04.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr02-05.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr02-03.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr02-02.webp", "alt": "Project Preview Image" }
+          ]
+        },
+        {
+          "name": "Creative studio template",
+          "href": "/project-details",
+          "cursorText": "View Work",
+          "tags": ["Brand", "Marketing", "Website"],
+          "images": [
+            { "src": "/img/works/showcase-grid-x3/pr03-01.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr03-06.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr03-02.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr03-05.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr03-04.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr03-03.webp", "alt": "Project Preview Image" }
+          ]
+        },
+        {
+          "name": "Interactive concept",
+          "href": "/project-details",
+          "cursorText": "View Work",
+          "tags": ["Brand", "Marketing", "Website"],
+          "images": [
+            { "src": "/img/works/showcase-grid-x3/pr04-01.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr04-02.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr04-03.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr04-04.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr04-05.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr04-06.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr04-07.webp", "alt": "Project Preview Image" }
+          ]
+        },
+        {
+          "name": "Interactive concept",
+          "href": "/project-details",
+          "cursorText": "View Work",
+          "tags": ["Brand", "Marketing", "Website"],
+          "images": [
+            { "src": "/img/works/showcase-grid-x3/pr05-01.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr05-04.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr05-05.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr05-06.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr05-03.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr05-02.webp", "alt": "Project Preview Image" }
+          ]
+        },
+        {
+          "name": "Interactive concept",
+          "href": "/project-details",
+          "cursorText": "View Work",
+          "tags": ["Brand", "Marketing", "Website"],
+          "images": [
+            { "src": "/img/works/showcase-grid-x3/pr06-01.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr06-07.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr06-06.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr06-05.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr06-04.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr06-03.webp", "alt": "Project Preview Image" },
+            { "src": "/img/works/showcase-grid-x3/pr06-02.webp", "alt": "Project Preview Image" }
+          ]
+        }
+      ],
+      "allProjectsLink": {
+        "buttonCaption": "All Works",
+        "href": "/works-default",
+        "cursorText": "All Works",
+        "images": [
+          { "src": "/img/works/800x450_all03.webp", "alt": "Project Preview Image" },
+          { "src": "/img/works/800x450_all02.webp", "alt": "Project Preview Image" },
+          { "src": "/img/works/800x450_all01.webp", "alt": "Project Preview Image" },
+          { "src": "/img/works/800x450_all04.webp", "alt": "Project Preview Image" },
+          { "src": "/img/works/800x450_all05.webp", "alt": "Project Preview Image" },
+          { "src": "/img/works/800x450_all06.webp", "alt": "Project Preview Image" }
+        ]
+      }
+    },
+    "parallaxDividerImage2": {
+      "image": "/img/illustrations/1920x1080_divider-01.webp",
+      "button": {
+        "caption": "Let's meet",
+        "href": "/team"
+      },
+      "caption": {
+        "text": "Small but powerful team",
+        "href": "/team",
+        "cursorText": "Our Team"
+      }
+    },
+    "techStackList": {
+      "sectionTitle": {
+        "number": "T/04",
+        "title": "Our tech stack"
+      },
+      "asideCaption": {
+        "lead": "A powerhouse in",
+        "body": "full-stack development solutions"
+      },
+      "columns": [
+        {
+          "items": [
+            { "name": "Angular" },
+            { "name": "PHP" },
+            { "name": "Python" },
+            { "name": "Android" }
+          ]
+        },
+        {
+          "items": [
+            { "name": "React" },
+            { "name": "C#" },
+            { "name": "C++" },
+            { "name": "iOS" }
+          ]
+        },
+        {
+          "items": [
+            { "name": "Vue.js" },
+            { "name": "JavaScript" },
+            { "name": "Flutter" },
+            { "name": ".NET" }
+          ]
+        }
+      ]
+    },
+    "parallaxDividerImage3": {
+      "image": "/img/illustrations/1920x1080_divider-07.webp"
+    },
+    "blogPreview": {
+      "sectionTitle": {
+        "number": "I/05",
+        "title": "Recent insights",
+        "href": "/blog-standard",
+        "cursorText": "More Posts"
+      },
+      "overviewButton": {
+        "caption": "News Overview",
+        "href": "/blog-standard"
+      },
+      "posts": [
+        {
+          "date": "02 February, 2026",
+          "title": "Frontend innovations and user journeys",
+          "href": "/blog-article",
+          "cursorText": "Read Post",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-01.webp", "alt": "Blog Preview Image" },
+          "tags": ["UI/UX", "Development", "Insights"]
+        },
+        {
+          "date": "28 January, 2026",
+          "title": "Branding in creating digital experiences",
+          "href": "/blog-article",
+          "cursorText": "Read Post",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-02.webp", "alt": "Blog Preview Image" },
+          "tags": ["Concept", "Editorial", "Event"]
+        },
+        {
+          "date": "15 January, 2026",
+          "title": "Designing for the future of interactive digital spaces",
+          "href": "/blog-article",
+          "cursorText": "Read Post",
+          "image": { "src": "/img/blog/preview/grid-x3/pr-03.webp", "alt": "Blog Preview Image" },
+          "tags": ["Midjourney", "News", "Editorial"]
+        }
+      ]
+    },
+    "cta": {
+      "buttonCaption": "Write a line",
+      "buttonHref": "/contact",
+      "caption": "Let's talk about your project",
+      "captionHref": "/contact",
+      "cursorText": "Contact Us"
+    }
+  }
+}
